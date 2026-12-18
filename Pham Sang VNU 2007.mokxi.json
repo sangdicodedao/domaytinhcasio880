@@ -1,0 +1,1451 @@
+{
+  "version": 1,
+  "name": "Pham Sang VNU 2007",
+  "parts": [
+    {
+      "id": "esp32s3cam1",
+      "type": "esp32s3cam",
+      "props": {
+        "wifiRssi": -52,
+        "wifiSsid": "Mokxi-Lab",
+        "wifiPassword": "breadboard",
+        "wifiMac": ""
+      },
+      "x": 840,
+      "y": -380,
+      "rot": 0
+    },
+    {
+      "id": "oled",
+      "type": "ssd1309",
+      "props": {
+        "bus": "i2c"
+      },
+      "x": 340,
+      "y": -300,
+      "rot": 0,
+      "label": "OLED 2.42 SSD1309 (I2C)"
+    },
+    {
+      "id": "mcp",
+      "type": "mcp23017",
+      "props": {},
+      "x": 760,
+      "y": 180,
+      "rot": 0,
+      "label": "MCP23017 0x20"
+    },
+    {
+      "id": "r12k",
+      "type": "resistor",
+      "props": {
+        "value": 12000,
+        "power": "1/4 W"
+      },
+      "x": 600,
+      "y": 320,
+      "rot": 0,
+      "label": "12k RESET-VDD"
+    },
+    {
+      "id": "k00",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1220,
+      "y": -440,
+      "rot": 0,
+      "label": "ON"
+    },
+    {
+      "id": "k01",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1360,
+      "y": -440,
+      "rot": 0,
+      "label": "HOME"
+    },
+    {
+      "id": "k02",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1500,
+      "y": -440,
+      "rot": 0,
+      "label": "SET"
+    },
+    {
+      "id": "k03",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1640,
+      "y": -440,
+      "rot": 0,
+      "label": "SHIFT"
+    },
+    {
+      "id": "k04",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1780,
+      "y": -440,
+      "rot": 0,
+      "label": "BACK"
+    },
+    {
+      "id": "k05",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1920,
+      "y": -440,
+      "rot": 0,
+      "label": "UP"
+    },
+    {
+      "id": "k10",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1220,
+      "y": -325,
+      "rot": 0,
+      "label": "TOOLS"
+    },
+    {
+      "id": "k11",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1360,
+      "y": -325,
+      "rot": 0,
+      "label": "FORMAT"
+    },
+    {
+      "id": "k12",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1500,
+      "y": -325,
+      "rot": 0,
+      "label": "CAT"
+    },
+    {
+      "id": "k13",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1640,
+      "y": -325,
+      "rot": 0,
+      "label": "LEFT"
+    },
+    {
+      "id": "k14",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1780,
+      "y": -325,
+      "rot": 0,
+      "label": "OK"
+    },
+    {
+      "id": "k15",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1920,
+      "y": -325,
+      "rot": 0,
+      "label": "RIGHT"
+    },
+    {
+      "id": "k20",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1220,
+      "y": -210,
+      "rot": 0,
+      "label": "("
+    },
+    {
+      "id": "k21",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1360,
+      "y": -210,
+      "rot": 0,
+      "label": ")"
+    },
+    {
+      "id": "k22",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1500,
+      "y": -210,
+      "rot": 0,
+      "label": "SQR"
+    },
+    {
+      "id": "k23",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1640,
+      "y": -210,
+      "rot": 0,
+      "label": "POW"
+    },
+    {
+      "id": "k24",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1780,
+      "y": -210,
+      "rot": 0,
+      "label": "DOWN"
+    },
+    {
+      "id": "k25",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1920,
+      "y": -210,
+      "rot": 0,
+      "label": "FRAC"
+    },
+    {
+      "id": "k30",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1220,
+      "y": -95,
+      "rot": 0,
+      "label": "SIN"
+    },
+    {
+      "id": "k31",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1360,
+      "y": -95,
+      "rot": 0,
+      "label": "COS"
+    },
+    {
+      "id": "k32",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1500,
+      "y": -95,
+      "rot": 0,
+      "label": "TAN"
+    },
+    {
+      "id": "k33",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1640,
+      "y": -95,
+      "rot": 0,
+      "label": "LOG"
+    },
+    {
+      "id": "k34",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1780,
+      "y": -95,
+      "rot": 0,
+      "label": "LN"
+    },
+    {
+      "id": "k35",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1920,
+      "y": -95,
+      "rot": 0,
+      "label": "PI"
+    },
+    {
+      "id": "k40",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1220,
+      "y": 20,
+      "rot": 0,
+      "label": "7"
+    },
+    {
+      "id": "k41",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1360,
+      "y": 20,
+      "rot": 0,
+      "label": "8"
+    },
+    {
+      "id": "k42",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1500,
+      "y": 20,
+      "rot": 0,
+      "label": "9"
+    },
+    {
+      "id": "k43",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1640,
+      "y": 20,
+      "rot": 0,
+      "label": "DEL"
+    },
+    {
+      "id": "k44",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1780,
+      "y": 20,
+      "rot": 0,
+      "label": "AC"
+    },
+    {
+      "id": "k45",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1920,
+      "y": 20,
+      "rot": 0,
+      "label": "R4C5"
+    },
+    {
+      "id": "k50",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1220,
+      "y": 135,
+      "rot": 0,
+      "label": "4"
+    },
+    {
+      "id": "k51",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1360,
+      "y": 135,
+      "rot": 0,
+      "label": "5"
+    },
+    {
+      "id": "k52",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1500,
+      "y": 135,
+      "rot": 0,
+      "label": "6"
+    },
+    {
+      "id": "k53",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1640,
+      "y": 135,
+      "rot": 0,
+      "label": "*"
+    },
+    {
+      "id": "k54",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1780,
+      "y": 135,
+      "rot": 0,
+      "label": "/"
+    },
+    {
+      "id": "k55",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1920,
+      "y": 135,
+      "rot": 0,
+      "label": "R5C5"
+    },
+    {
+      "id": "k60",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1220,
+      "y": 250,
+      "rot": 0,
+      "label": "1"
+    },
+    {
+      "id": "k61",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1360,
+      "y": 250,
+      "rot": 0,
+      "label": "2"
+    },
+    {
+      "id": "k62",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1500,
+      "y": 250,
+      "rot": 0,
+      "label": "3"
+    },
+    {
+      "id": "k63",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1640,
+      "y": 250,
+      "rot": 0,
+      "label": "+"
+    },
+    {
+      "id": "k64",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1780,
+      "y": 250,
+      "rot": 0,
+      "label": "-"
+    },
+    {
+      "id": "k65",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1920,
+      "y": 250,
+      "rot": 0,
+      "label": "R6C5"
+    },
+    {
+      "id": "k70",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1220,
+      "y": 365,
+      "rot": 0,
+      "label": "0"
+    },
+    {
+      "id": "k71",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1360,
+      "y": 365,
+      "rot": 0,
+      "label": "."
+    },
+    {
+      "id": "k72",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1500,
+      "y": 365,
+      "rot": 0,
+      "label": "EXP"
+    },
+    {
+      "id": "k73",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1640,
+      "y": 365,
+      "rot": 0,
+      "label": "ANS"
+    },
+    {
+      "id": "k74",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1780,
+      "y": 365,
+      "rot": 0,
+      "label": "EXE"
+    },
+    {
+      "id": "k75",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1920,
+      "y": 365,
+      "rot": 0,
+      "label": "R7C5"
+    },
+    {
+      "id": "pin502535",
+      "type": "pouchcell",
+      "props": {
+        "capacity": 400,
+        "charge": 90
+      },
+      "x": -40,
+      "y": 160,
+      "rot": 0,
+      "label": "Pin Li-Po 502535 (~400 mAh, có mạch bảo"
+    },
+    {
+      "id": "tp4056",
+      "type": "tp4056c",
+      "props": {},
+      "x": 200,
+      "y": 200,
+      "rot": 0,
+      "label": "Mạch sạc TP4056 Type-C (BAT+ ≙ B+/OUT+,"
+    },
+    {
+      "id": "ss12d00",
+      "type": "slideswitch",
+      "props": {},
+      "x": 400,
+      "y": 220,
+      "rot": 0,
+      "label": "Công tắc SS12D00: chân 2 giữa, chân 3 ="
+    },
+    {
+      "id": "yagi",
+      "type": "mt3608",
+      "props": {
+        "volts": 5
+      },
+      "x": 360,
+      "y": 400,
+      "rot": 0,
+      "label": "Tăng áp YaGi đã tách A, B → 5,0 V"
+    },
+    {
+      "id": "ctan1",
+      "type": "capacitor",
+      "props": {
+        "value": 47
+      },
+      "x": 760,
+      "y": 0,
+      "rot": 0,
+      "label": "Tụ tantalum 47 µF/10 V (476A) #1, vạch ="
+    },
+    {
+      "id": "ctan2",
+      "type": "capacitor",
+      "props": {
+        "value": 47
+      },
+      "x": 760,
+      "y": 80,
+      "rot": 0,
+      "label": "Tụ tantalum 47 µF/10 V (476A) #2, vạch ="
+    },
+    {
+      "id": "rpu_sda",
+      "type": "resistor",
+      "props": {
+        "value": 4700,
+        "power": "1/4 W"
+      },
+      "x": 420,
+      "y": -400,
+      "rot": 0,
+      "label": "Trở 4,7 kΩ kéo lên SDA (chỉ khi đo SDA–V"
+    },
+    {
+      "id": "rpu_scl",
+      "type": "resistor",
+      "props": {
+        "value": 4700,
+        "power": "1/4 W"
+      },
+      "x": 560,
+      "y": -400,
+      "rot": 0,
+      "label": "Trở 4,7 kΩ kéo lên SCL (chỉ khi đo SDA–V"
+    }
+  ],
+  "wires": [
+    {
+      "id": "w1",
+      "from": "esp32s3cam1:3V3",
+      "to": "oled:VCC",
+      "color": "#e14b4b"
+    },
+    {
+      "id": "w2",
+      "from": "esp32s3cam1:3V3b",
+      "to": "mcp:VDD",
+      "color": "#e14b4b"
+    },
+    {
+      "id": "w3",
+      "from": "mcp:VDD",
+      "to": "r12k:1",
+      "color": "#e14b4b"
+    },
+    {
+      "id": "w4",
+      "from": "r12k:2",
+      "to": "mcp:RESET",
+      "color": "#e14b4b"
+    },
+    {
+      "id": "w5",
+      "from": "esp32s3cam1:G",
+      "to": "oled:GND",
+      "color": "#222222"
+    },
+    {
+      "id": "w6",
+      "from": "esp32s3cam1:Gb",
+      "to": "mcp:VSS",
+      "color": "#222222"
+    },
+    {
+      "id": "w7",
+      "from": "mcp:VSS",
+      "to": "mcp:A0",
+      "color": "#222222"
+    },
+    {
+      "id": "w8",
+      "from": "mcp:A0",
+      "to": "mcp:A1",
+      "color": "#222222"
+    },
+    {
+      "id": "w9",
+      "from": "mcp:A1",
+      "to": "mcp:A2",
+      "color": "#222222"
+    },
+    {
+      "id": "w10",
+      "from": "oled:DC",
+      "to": "oled:GND",
+      "color": "#222222"
+    },
+    {
+      "id": "w11",
+      "from": "oled:CS",
+      "to": "oled:GND",
+      "color": "#222222"
+    },
+    {
+      "id": "w12",
+      "from": "esp32s3cam1:1",
+      "to": "oled:SDA",
+      "color": "#2f6fe4"
+    },
+    {
+      "id": "w13",
+      "from": "esp32s3cam1:1",
+      "to": "mcp:SDA",
+      "color": "#2f6fe4"
+    },
+    {
+      "id": "w14",
+      "from": "esp32s3cam1:2",
+      "to": "oled:SCK",
+      "color": "#e8b400"
+    },
+    {
+      "id": "w15",
+      "from": "esp32s3cam1:2",
+      "to": "mcp:SCL",
+      "color": "#e8b400"
+    },
+    {
+      "id": "w16",
+      "from": "esp32s3cam1:14",
+      "to": "oled:RES",
+      "color": "#8a4fd8"
+    },
+    {
+      "id": "w17",
+      "from": "mcp:GPA0",
+      "to": "k00:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w18",
+      "from": "mcp:GPB0",
+      "to": "k00:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w19",
+      "from": "k00:1b",
+      "to": "k01:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w20",
+      "from": "mcp:GPB1",
+      "to": "k01:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w21",
+      "from": "k01:1b",
+      "to": "k02:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w22",
+      "from": "mcp:GPB2",
+      "to": "k02:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w23",
+      "from": "k02:1b",
+      "to": "k03:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w24",
+      "from": "mcp:GPB3",
+      "to": "k03:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w25",
+      "from": "k03:1b",
+      "to": "k04:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w26",
+      "from": "mcp:GPB4",
+      "to": "k04:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w27",
+      "from": "k04:1b",
+      "to": "k05:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w28",
+      "from": "mcp:GPB5",
+      "to": "k05:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w29",
+      "from": "mcp:GPA1",
+      "to": "k10:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w30",
+      "from": "k00:2b",
+      "to": "k10:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w31",
+      "from": "k10:1b",
+      "to": "k11:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w32",
+      "from": "k01:2b",
+      "to": "k11:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w33",
+      "from": "k11:1b",
+      "to": "k12:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w34",
+      "from": "k02:2b",
+      "to": "k12:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w35",
+      "from": "k12:1b",
+      "to": "k13:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w36",
+      "from": "k03:2b",
+      "to": "k13:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w37",
+      "from": "k13:1b",
+      "to": "k14:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w38",
+      "from": "k04:2b",
+      "to": "k14:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w39",
+      "from": "k14:1b",
+      "to": "k15:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w40",
+      "from": "k05:2b",
+      "to": "k15:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w41",
+      "from": "mcp:GPA2",
+      "to": "k20:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w42",
+      "from": "k10:2b",
+      "to": "k20:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w43",
+      "from": "k20:1b",
+      "to": "k21:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w44",
+      "from": "k11:2b",
+      "to": "k21:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w45",
+      "from": "k21:1b",
+      "to": "k22:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w46",
+      "from": "k12:2b",
+      "to": "k22:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w47",
+      "from": "k22:1b",
+      "to": "k23:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w48",
+      "from": "k13:2b",
+      "to": "k23:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w49",
+      "from": "k23:1b",
+      "to": "k24:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w50",
+      "from": "k14:2b",
+      "to": "k24:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w51",
+      "from": "k24:1b",
+      "to": "k25:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w52",
+      "from": "k15:2b",
+      "to": "k25:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w53",
+      "from": "mcp:GPA3",
+      "to": "k30:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w54",
+      "from": "k20:2b",
+      "to": "k30:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w55",
+      "from": "k30:1b",
+      "to": "k31:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w56",
+      "from": "k21:2b",
+      "to": "k31:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w57",
+      "from": "k31:1b",
+      "to": "k32:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w58",
+      "from": "k22:2b",
+      "to": "k32:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w59",
+      "from": "k32:1b",
+      "to": "k33:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w60",
+      "from": "k23:2b",
+      "to": "k33:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w61",
+      "from": "k33:1b",
+      "to": "k34:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w62",
+      "from": "k24:2b",
+      "to": "k34:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w63",
+      "from": "k34:1b",
+      "to": "k35:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w64",
+      "from": "k25:2b",
+      "to": "k35:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w65",
+      "from": "mcp:GPA4",
+      "to": "k40:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w66",
+      "from": "k30:2b",
+      "to": "k40:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w67",
+      "from": "k40:1b",
+      "to": "k41:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w68",
+      "from": "k31:2b",
+      "to": "k41:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w69",
+      "from": "k41:1b",
+      "to": "k42:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w70",
+      "from": "k32:2b",
+      "to": "k42:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w71",
+      "from": "k42:1b",
+      "to": "k43:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w72",
+      "from": "k33:2b",
+      "to": "k43:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w73",
+      "from": "k43:1b",
+      "to": "k44:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w74",
+      "from": "k34:2b",
+      "to": "k44:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w75",
+      "from": "k44:1b",
+      "to": "k45:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w76",
+      "from": "k35:2b",
+      "to": "k45:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w77",
+      "from": "mcp:GPA5",
+      "to": "k50:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w78",
+      "from": "k40:2b",
+      "to": "k50:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w79",
+      "from": "k50:1b",
+      "to": "k51:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w80",
+      "from": "k41:2b",
+      "to": "k51:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w81",
+      "from": "k51:1b",
+      "to": "k52:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w82",
+      "from": "k42:2b",
+      "to": "k52:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w83",
+      "from": "k52:1b",
+      "to": "k53:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w84",
+      "from": "k43:2b",
+      "to": "k53:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w85",
+      "from": "k53:1b",
+      "to": "k54:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w86",
+      "from": "k44:2b",
+      "to": "k54:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w87",
+      "from": "k54:1b",
+      "to": "k55:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w88",
+      "from": "k45:2b",
+      "to": "k55:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w89",
+      "from": "mcp:GPA6",
+      "to": "k60:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w90",
+      "from": "k50:2b",
+      "to": "k60:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w91",
+      "from": "k60:1b",
+      "to": "k61:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w92",
+      "from": "k51:2b",
+      "to": "k61:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w93",
+      "from": "k61:1b",
+      "to": "k62:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w94",
+      "from": "k52:2b",
+      "to": "k62:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w95",
+      "from": "k62:1b",
+      "to": "k63:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w96",
+      "from": "k53:2b",
+      "to": "k63:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w97",
+      "from": "k63:1b",
+      "to": "k64:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w98",
+      "from": "k54:2b",
+      "to": "k64:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w99",
+      "from": "k64:1b",
+      "to": "k65:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w100",
+      "from": "k55:2b",
+      "to": "k65:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w101",
+      "from": "mcp:GPA7",
+      "to": "k70:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w102",
+      "from": "k60:2b",
+      "to": "k70:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w103",
+      "from": "k70:1b",
+      "to": "k71:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w104",
+      "from": "k61:2b",
+      "to": "k71:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w105",
+      "from": "k71:1b",
+      "to": "k72:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w106",
+      "from": "k62:2b",
+      "to": "k72:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w107",
+      "from": "k72:1b",
+      "to": "k73:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w108",
+      "from": "k63:2b",
+      "to": "k73:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w109",
+      "from": "k73:1b",
+      "to": "k74:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w110",
+      "from": "k64:2b",
+      "to": "k74:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w111",
+      "from": "k74:1b",
+      "to": "k75:1a",
+      "color": "#2e9e4f"
+    },
+    {
+      "id": "w112",
+      "from": "k65:2b",
+      "to": "k75:2a",
+      "color": "#e07b24"
+    },
+    {
+      "id": "w113",
+      "from": "pin502535:V+",
+      "to": "tp4056:BAT+",
+      "color": "#e14b4b",
+      "gauge": 26
+    },
+    {
+      "id": "w114",
+      "from": "pin502535:V-",
+      "to": "tp4056:BAT-",
+      "color": "#222222",
+      "gauge": 26
+    },
+    {
+      "id": "w115",
+      "from": "tp4056:BAT+",
+      "to": "ss12d00:2",
+      "color": "#e14b4b",
+      "gauge": 26
+    },
+    {
+      "id": "w116",
+      "from": "ss12d00:3",
+      "to": "yagi:VIN+",
+      "color": "#e14b4b",
+      "gauge": 26
+    },
+    {
+      "id": "w117",
+      "from": "tp4056:BAT-",
+      "to": "yagi:VIN-",
+      "color": "#222222",
+      "gauge": 26
+    },
+    {
+      "id": "w118",
+      "from": "yagi:VOUT+",
+      "to": "esp32s3cam1:5V",
+      "color": "#e14b4b",
+      "gauge": 26
+    },
+    {
+      "id": "w119",
+      "from": "yagi:VOUT-",
+      "to": "esp32s3cam1:G",
+      "color": "#222222",
+      "gauge": 26
+    },
+    {
+      "id": "w120",
+      "from": "ctan1:1",
+      "to": "esp32s3cam1:5V",
+      "color": "#e14b4b"
+    },
+    {
+      "id": "w121",
+      "from": "ctan1:2",
+      "to": "esp32s3cam1:G",
+      "color": "#222222"
+    },
+    {
+      "id": "w122",
+      "from": "ctan2:1",
+      "to": "ctan1:1",
+      "color": "#e14b4b"
+    },
+    {
+      "id": "w123",
+      "from": "ctan2:2",
+      "to": "ctan1:2",
+      "color": "#222222"
+    },
+    {
+      "id": "w124",
+      "from": "rpu_sda:1",
+      "to": "oled:VCC",
+      "color": "#e14b4b"
+    },
+    {
+      "id": "w125",
+      "from": "rpu_sda:2",
+      "to": "oled:SDA",
+      "color": "#2f6fe4"
+    },
+    {
+      "id": "w126",
+      "from": "rpu_scl:1",
+      "to": "oled:VCC",
+      "color": "#e14b4b"
+    },
+    {
+      "id": "w127",
+      "from": "rpu_scl:2",
+      "to": "oled:SCK",
+      "color": "#e8b400"
+    }
+  ],
+  "projects": {
+    "*": {
+      "files": {
+        "sketch.ino": "// Mokxi.\n// This circuit has no board, so Run simulates the parts only.\n// Add a board and pick a program in its Firmware panel: the editor then shows\n// that program's source, and Run builds what you type here for that board.\n\nvoid setup() {\n  pinMode(13, OUTPUT);\n  Serial.begin(115200);\n}\n\nvoid loop() {\n  digitalWrite(13, HIGH);\n  delay(500);\n  digitalWrite(13, LOW);\n  delay(500);\n}\n"
+      },
+      "main": "sketch.ino"
+    },
+    "esp32s3cam1": {
+      "files": {
+        "sketch.ino": "/*\n * =========================================================================\n *  CASIO fx-880BTG AI EDITION - FIRMWARE V4.2\n *  Phan cung : ESP32-S3-N16R8 CAM + OV2640 + OLED 2.42\" SSD1309 (I2C 0x3C)\n *              + MCP23017 (0x20) + ma tran phim 8x6 cua bo mach Casio\n *  Moi truong: Arduino IDE 2.x + goi \"esp32 by Espressif Systems\" 3.x\n *  Thu vien  : Adafruit SSD1306 (kem Adafruit GFX, Adafruit BusIO), ArduinoJson 7.x\n *  Tools     : Board ESP32S3 Dev Module | Flash Size 16MB | Partition Huge APP\n *              PSRAM OPI PSRAM | USB CDC On Boot: Disabled (nap qua cong UART)\n *\n *  Tinh nang:\n *   - 4 buoc tu kiem thu khi bat nguon: OPI PSRAM, OLED 0x3C, MCP23017 0x20, OV2640\n *   - May tinh: + - * / ( ) ^ sqrt sin cos tan (DEG) log ln pi Ans E, nhan ngam\n *   - Camera AI: EXE/OK chup SVGA, SHIFT+EXE chup XGA, 4 kieu cau lenh (TOOLS/FORMAT)\n *   - Lich su 3 cau tra loi gan nhat (SHIFT+3 hoac HOME > 3)\n *   - Cai dat (SETTINGS): 1 Wi-Fi/API Key/Model, 2 Test Camera, 3 Xoa Wi-Fi, 4 Do phim\n *   - Do toa do 48 vi tri phim: TOOLS (tu man hinh may tinh) hoac SETTINGS > 4\n *   - Giu AC 2 giay o moi man hinh: thoat nhanh ve may tinh (che do do phim: 1,5 giay)\n *   - Nut BOOT tren bo ESP32 (dung khi chua han phim): bam = chup SVGA, giu 3 giay =\n *     mo cong cau hinh Casio-AI-Setup\n *   - TLS xac thuc chung chi Google Trust Services, API Key gui qua header\n *   - Model mac dinh gemini-3.5-flash-lite, tu chuyen du phong khi gap HTTP 404\n * =========================================================================\n */\n\n#include <Arduino.h>\n#include <WiFi.h>\n#include <WebServer.h>\n#include <WiFiClientSecure.h>\n#include <HTTPClient.h>\n#include <Preferences.h>\n#include <Wire.h>\n#include <ArduinoJson.h>\n#include <Adafruit_GFX.h>\n#include <Adafruit_SSD1306.h>\n#include <stdarg.h>\n#include <math.h>\n#include \"esp_camera.h\"\n\n// =====================================================================\n// 1. CAU HINH PHAN CUNG\n// =====================================================================\n#define FW_VERSION      \"V4.2\"\n#define I2C_SDA         1\n#define I2C_SCL         2\n#define I2C_FREQ_HZ     100000UL\n#define OLED_ADDR       0x3C\n#define OLED_RST_PIN    14      // Chi noi khi OLED la loai 7 chan (co chan RES). Loai 4 chan: bo trong.\n#define MCP_ADDR        0x20\n#define BOOT_BTN_PIN    0       // Nut BOOT tren bo ESP32-S3\n\n// Camera OV2640 (ESP32-S3-N16R8 CAM)\n#define PWDN_GPIO_NUM   -1\n#define RESET_GPIO_NUM  -1\n#define XCLK_GPIO_NUM   15\n#define SIOD_GPIO_NUM   4\n#define SIOC_GPIO_NUM   5\n#define Y9_GPIO_NUM     16\n#define Y8_GPIO_NUM     17\n#define Y7_GPIO_NUM     18\n#define Y6_GPIO_NUM     12\n#define Y5_GPIO_NUM     10\n#define Y4_GPIO_NUM     8\n#define Y3_GPIO_NUM     9\n#define Y2_GPIO_NUM     11\n#define VSYNC_GPIO_NUM  6\n#define HREF_GPIO_NUM   7\n#define PCLK_GPIO_NUM   13\n\n// Thanh ghi MCP23017 (IOCON.BANK = 0)\nstatic const uint8_t MCP_IODIRA   = 0x00;\nstatic const uint8_t MCP_IODIRB   = 0x01;\nstatic const uint8_t MCP_IPOLA    = 0x02;\nstatic const uint8_t MCP_IPOLB    = 0x03;\nstatic const uint8_t MCP_GPINTENA = 0x04;\nstatic const uint8_t MCP_GPINTENB = 0x05;\nstatic const uint8_t MCP_IOCON    = 0x0A;\nstatic const uint8_t MCP_GPPUA    = 0x0C;\nstatic const uint8_t MCP_GPPUB    = 0x0D;\nstatic const uint8_t MCP_GPIOB    = 0x13;\nstatic const uint8_t MCP_OLATA    = 0x14;\nstatic const uint8_t MCP_OLATB    = 0x15;\n\nstatic const uint8_t  KEY_ROWS            = 8;\nstatic const uint8_t  KEY_COLS            = 6;\nstatic const uint8_t  COL_MASK            = 0x3F;   // GPB0..GPB5\nstatic const uint32_t KEY_POLL_MS         = 5;\nstatic const uint32_t KEY_DEBOUNCE_MS     = 25;\nstatic const uint32_t AC_HOLD_KEYTEST_MS  = 1500;\nstatic const uint32_t AC_HOLD_PANIC_MS    = 2000;\nstatic const uint32_t BOOT_LONG_MS        = 3000;\nstatic const uint8_t  MCP_MAX_ERRORS      = 20;\n\nstatic const char*  AP_SSID          = \"Casio-AI-Setup\";\nstatic const char*  PREF_NS          = \"casio_ai\";\nstatic const char*  DEFAULT_MODEL    = \"gemini-3.5-flash-lite\";\nstatic const char*  FALLBACK_MODELS[] = {\"gemini-3.5-flash-lite\", \"gemini-3.1-flash-lite\", \"gemini-2.5-flash-lite\"};\nstatic const size_t FALLBACK_COUNT   = sizeof(FALLBACK_MODELS) / sizeof(FALLBACK_MODELS[0]);\nstatic const char*  GEMINI_BASE_URL  = \"https://generativelanguage.googleapis.com/v1beta/models/\";\n\nstatic const size_t AI_TEXT_MAX       = 6000;\nstatic const int    OLED_COLS         = 21;\nstatic const int    AI_LINES_PER_PAGE = 6;\nstatic const int    AI_MAX_LINES      = 400;\nstatic const int    HISTORY_SIZE      = 3;\nstatic const int    CALC_MAX_LEN      = 60;\nstatic const int    CALC_MAX_TOKENS   = 64;\n\n// Chung chi goc Google Trust Services (GTS Root R1, R3, R4 - het han 22/06/2036)\nstatic const char GOOGLE_ROOT_CA[] = R\"PEM(-----BEGIN CERTIFICATE-----\nMIIFVzCCAz+gAwIBAgINAgPlk28xsBNJiGuiFzANBgkqhkiG9w0BAQwFADBHMQswCQYDVQQGEwJV\nUzEiMCAGA1UEChMZR29vZ2xlIFRydXN0IFNlcnZpY2VzIExMQzEUMBIGA1UEAxMLR1RTIFJvb3Qg\nUjEwHhcNMTYwNjIyMDAwMDAwWhcNMzYwNjIyMDAwMDAwWjBHMQswCQYDVQQGEwJVUzEiMCAGA1UE\nChMZR29vZ2xlIFRydXN0IFNlcnZpY2VzIExMQzEUMBIGA1UEAxMLR1RTIFJvb3QgUjEwggIiMA0G\nCSqGSIb3DQEBAQUAA4ICDwAwggIKAoICAQC2EQKLHuOhd5s73L+UPreVp0A8of2C+X0yBoJx9vaM\nf/vo27xqLpeXo4xL+Sv2sfnOhB2x+cWX3u+58qPpvBKJXqeqUqv4IyfLpLGcY9vXmX7wCl7raKb0\nxlpHDU0QM+NOsROjyBhsS+z8CZDfnWQpJSMHobTSPS5g4M/SCYe7zUjwTcLCeoiKu7rPWRnWr4+w\nB7CeMfGCwcDfLqZtbBkOtdh+JhpFAz2weaSUKK0PfyblqAj+lug8aJRT7oM6iCsVlgmy4HqMLnXW\nnOunVmSPlk9orj2XwoSPwLxAwAtcvfaHszVsrBhQf4TgTM2S0yDpM7xSma8ytSmzJSq0SPly4cpk\n9+aCEI3oncKKiPo4Zor8Y/kB+Xj9e1x3+naH+uzfsQ55lVe0vSbv1gHR6xYKu44LtcXFilWr06zq\nkUspzBmkMiVOKvFlRNACzqrOSbTqn3yDsEB750Orp2yjj32JgfpMpf/VjsPOS+C12LOORc92wO1A\nK/1TD7Cn1TsNsYqiA94xrcx36m97PtbfkSIS5r762DL8EGMUUXLeXdYWk70paDPvOmbsB4om3xPX\nV2V4J95eSRQAogB/mqghtqmxlbCluQ0WEdrHbEg8QOB+DVrNVjzRlwW5y0vtOUucxD/SVRNuJLDW\ncfr0wbrM7Rv1/oFB2ACYPTrIrnqYNxgFlQIDAQABo0IwQDAOBgNVHQ8BAf8EBAMCAYYwDwYDVR0T\nAQH/BAUwAwEB/zAdBgNVHQ4EFgQU5K8rJnEaK0gnhS9SZizv8IkTcT4wDQYJKoZIhvcNAQEMBQAD\nggIBAJ+qQibbC5u+/x6Wki4+omVKapi6Ist9wTrYggoGxval3sBOh2Z5ofmmWJyq+bXmYOfg6LEe\nQkEzCzc9zolwFcq1JKjPa7XSQCGYzyI0zzvFIoTgxQ6KfF2I5DUkzps+GlQebtuyh6f88/qBVRRi\nClmpIgUxPoLW7ttXNLwzldMXG+gnoot7TiYaelpkttGsN/H9oPM47HLwEXWdyzRSjeZ2axfG34ar\nJ45JK3VmgRAhpuo+9K4l/3wV3s6MJT/KYnAK9y8JZgfIPxz88NtFMN9iiMG1D53Dn0reWVlHxYci\nNuaCp+0KueIHoI17eko8cdLiA6EfMgfdG+RCzgwARWGAtQsgWSl4vflVy2PFPEz0tv/bal8xa5me\nLMFrUKTX5hgUvYU/Z6tGn6D/Qqc6f1zLXbBwHSs09dR2CQzreExZBfMzQsNhFRAbd03OIozUhfJF\nfbdT6u9AWpQKXCBfTkBdYiJ23//OYb2MI3jSNwLgjt7RETeJ9r/tSQdirpLsQBqvFAnZ0E6yove+\n7u7Y/9waLd64NnHi/Hm3lCXRSHNboTXns5lndcEZOitHTtNCjv0xyBZm2tIMPNuzjsmhDYAPexZ3\nFL//2wmUspO8IFgV6dtxQ/PeEMMA3KgqlbbC1j+Qa3bbbP6MvPJwNQzcmRk13NfIRmPVNnGuV/u3\ngm3c\n-----END CERTIFICATE-----\n-----BEGIN CERTIFICATE-----\nMIICCTCCAY6gAwIBAgINAgPluILrIPglJ209ZjAKBggqhkjOPQQDAzBHMQswCQYDVQQGEwJVUzEi\nMCAGA1UEChMZR29vZ2xlIFRydXN0IFNlcnZpY2VzIExMQzEUMBIGA1UEAxMLR1RTIFJvb3QgUjMw\nHhcNMTYwNjIyMDAwMDAwWhcNMzYwNjIyMDAwMDAwWjBHMQswCQYDVQQGEwJVUzEiMCAGA1UEChMZ\nR29vZ2xlIFRydXN0IFNlcnZpY2VzIExMQzEUMBIGA1UEAxMLR1RTIFJvb3QgUjMwdjAQBgcqhkjO\nPQIBBgUrgQQAIgNiAAQfTzOHMymKoYTey8chWEGJ6ladK0uFxh1MJ7x/JlFyb+Kf1qPKzEUURout\n736GjOyxfi//qXGdGIRFBEFVbivqJn+7kAHjSxm65FSWRQmx1WyRRK2EE46ajA2ADDL24CejQjBA\nMA4GA1UdDwEB/wQEAwIBhjAPBgNVHRMBAf8EBTADAQH/MB0GA1UdDgQWBBTB8Sa6oC2uhYHP0/Eq\nEr24Cmf9vDAKBggqhkjOPQQDAwNpADBmAjEA9uEglRR7VKOQFhG/hMjqb2sXnh5GmCCbn9MN2azT\nL818+FsuVbu/3ZL3pAzcMeGiAjEA/JdmZuVDFhOD3cffL74UOO0BzrEXGhF16b0DjyZ+hOXJYKaV\n11RZt+cRLInUue4X\n-----END CERTIFICATE-----\n-----BEGIN CERTIFICATE-----\nMIICCTCCAY6gAwIBAgINAgPlwGjvYxqccpBQUjAKBggqhkjOPQQDAzBHMQswCQYDVQQGEwJVUzEi\nMCAGA1UEChMZR29vZ2xlIFRydXN0IFNlcnZpY2VzIExMQzEUMBIGA1UEAxMLR1RTIFJvb3QgUjQw\nHhcNMTYwNjIyMDAwMDAwWhcNMzYwNjIyMDAwMDAwWjBHMQswCQYDVQQGEwJVUzEiMCAGA1UEChMZ\nR29vZ2xlIFRydXN0IFNlcnZpY2VzIExMQzEUMBIGA1UEAxMLR1RTIFJvb3QgUjQwdjAQBgcqhkjO\nPQIBBgUrgQQAIgNiAATzdHOnaItgrkO4NcWBMHtLSZ37wWHO5t5GvWvVYRg1rkDdc/eJkTBa6zzu\nhXyiQHY7qca4R9gq55KRanPpsXI5nymfopjTX15YhmUPoYRlBtHci8nHc8iMai/lxKvRHYqjQjBA\nMA4GA1UdDwEB/wQEAwIBhjAPBgNVHRMBAf8EBTADAQH/MB0GA1UdDgQWBBSATNbrdP9JNqPV2Py1\nPsVq8JQdjDAKBggqhkjOPQQDAwNpADBmAjEA6ED/g94D9J+uHXqnLrmvT/aDHQ4thQEd0dlq7A/C\nr8deVl5c1RxYIigL9zC2L7F8AjEA8GE8p/SgguMh1YQdc4acLa/KNJvxn7kjNuK8YAOdgLOaVsjh\n4rsUecrNIdSUtUlD\n-----END CERTIFICATE-----\n)PEM\";\n\nAdafruit_SSD1306 display(128, 64, &Wire, OLED_RST_PIN);\nPreferences prefs;\nWebServer server(80);\n\n// =====================================================================\n// 2. TRANG THAI HE THONG\n// =====================================================================\nenum AppMode : uint8_t {\n  MODE_CALC,\n  MODE_HOME,\n  MODE_AI_CAM,\n  MODE_AI_RESULT,\n  MODE_HISTORY,\n  MODE_SETTINGS,\n  MODE_KEYTEST,\n  MODE_PORTAL\n};\n\nenum KeyAct : uint8_t { KEY_PRESS, KEY_AC_SHORT, KEY_AC_LONG };\n\nAppMode currentMode = MODE_CALC;\n\nbool      psramOK           = false;\nbool      oledOK            = false;\nbool      mcpOK             = false;\nbool      camOK             = false;\nesp_err_t camInitErr        = ESP_OK;\nsize_t    bootTestJpegBytes = 0;\nuint32_t  testKeyCount      = 0;\n\nString wifiSSID   = \"\";\nString wifiPass   = \"\";\nString geminiKey  = \"\";\nString modelName  = DEFAULT_MODEL;\nString apPassword = \"\";\n\nbool     portalActive = false;\nString   ssidOptions  = \"\";\nuint32_t restartAtMs  = 0;\nbool     lastWifiUp   = false;\n\n// May tinh\nString  calcExpr      = \"\";\nString  calcResult    = \"0\";\ndouble  lastAns       = 0.0;\nbool    justEvaluated = false;\nuint8_t calcTokLen[CALC_MAX_TOKENS];\nint     calcTokCount  = 0;\n\n// AI\nint    promptModeIdx = 0;\nbool   useXGA        = false;\nString aiResponse    = \"\";\nint    aiScrollLine  = 0;\n\nuint16_t wrapStart[AI_MAX_LINES];\nuint8_t  wrapLen[AI_MAX_LINES];\nint      wrapCount = 0;\n\nstruct HistoryEntry {\n  String  text;\n  uint8_t prompt;\n  bool    xga;\n};\nHistoryEntry history[HISTORY_SIZE];\nint historyCount = 0;\nint historyIdx   = 0;\n\nbool shiftArmed = false;\n\nconst char* promptLabels[4] = {\n  \"1:Giai chi tiet\",\n  \"2:Chi dap an\",\n  \"3:Dich Anh-Viet\",\n  \"4:Tom tat CT\"\n};\n\nconst char* promptTexts[4] = {\n  \"Giai bai tap trong anh tung buoc ngan gon, ro rang bang tieng Viet khong dau, chi dung ky tu ASCII, khong dung Markdown hay LaTeX. Ket luan dap an cuoi cung.\",\n  \"Doc cau hoi trong anh va CHI ghi dap an dung cuoi cung (VD: Cau 1: A, Cau 2: 42). Khong giai thich, tieng Viet khong dau, chi dung ky tu ASCII, khong dung Markdown.\",\n  \"Dich chinh xac van ban trong anh sang tieng Viet khong dau, chi dung ky tu ASCII, ngan gon de hieu, khong dung Markdown.\",\n  \"Tom tat cong thuc va kien thuc cot loi lien quan den bai trong anh bang tieng Viet khong dau, chi dung ky tu ASCII, khong dung Markdown hay LaTeX.\"\n};\n\n// Ban do phim [hang R0..R7][cot C0..C5]. O de \"\" la vi tri chua gan ten: van hien toa do khi do phim.\nconst char* keyMap[KEY_ROWS][KEY_COLS] = {\n  {\"ON\",    \"HOME\",   \"SET\",    \"SHIFT\",  \"BACK\",  \"UP\"},\n  {\"TOOLS\", \"FORMAT\", \"CAT\",    \"LEFT\",   \"OK\",    \"RIGHT\"},\n  {\"(\",     \")\",      \"SQR\",    \"POW\",    \"DOWN\",  \"FRAC\"},\n  {\"SIN\",   \"COS\",    \"TAN\",    \"LOG\",    \"LN\",    \"PI\"},\n  {\"7\",     \"8\",      \"9\",      \"DEL\",    \"AC\",    \"\"},\n  {\"4\",     \"5\",      \"6\",      \"*\",      \"/\",     \"\"},\n  {\"1\",     \"2\",      \"3\",      \"+\",      \"-\",     \"\"},\n  {\"0\",     \".\",      \"EXP\",    \"ANS\",    \"EXE\",   \"\"}\n};\n\n// =====================================================================\n// 3. NHAT KY SERIAL (luon ra cong UART du USB CDC On Boot bat hay tat)\n// =====================================================================\nvoid logf(const char* fmt, ...) {\n  char buf[320];\n  va_list ap;\n  va_start(ap, fmt);\n  vsnprintf(buf, sizeof(buf), fmt, ap);\n  va_end(ap);\n  Serial.print(buf);\n#if defined(ARDUINO_USB_CDC_ON_BOOT) && ARDUINO_USB_CDC_ON_BOOT\n  Serial0.print(buf);\n#endif\n}\n\n// =====================================================================\n// 4. GIAO TIEP I2C & MCP23017\n// =====================================================================\nbool mcpWrite(uint8_t reg, uint8_t val) {\n  Wire.beginTransmission(MCP_ADDR);\n  Wire.write(reg);\n  Wire.write(val);\n  return Wire.endTransmission() == 0;\n}\n\nbool mcpRead(uint8_t reg, uint8_t& val) {\n  Wire.beginTransmission(MCP_ADDR);\n  Wire.write(reg);\n  if (Wire.endTransmission(false) != 0) return false;\n  if (Wire.requestFrom((uint8_t)MCP_ADDR, (uint8_t)1) != 1) return false;\n  val = (uint8_t)Wire.read();\n  return true;\n}\n\n// Hang GPA0..GPA7: o trang thai cho tat ca la output LOW -> 1 lan doc GPIOB biet co phim nao duoc bam.\n// Cot GPB0..GPB5: input + pull-up 100k. GPB6, GPB7 khong dung: dat output LOW (theo khuyen cao datasheet).\nbool initMCP23017() {\n  Wire.beginTransmission(MCP_ADDR);\n  if (Wire.endTransmission() != 0) return false;\n  bool ok = mcpWrite(MCP_IOCON, 0x00) &&\n            mcpWrite(MCP_GPINTENA, 0x00) && mcpWrite(MCP_GPINTENB, 0x00) &&\n            mcpWrite(MCP_IPOLA, 0x00) && mcpWrite(MCP_IPOLB, 0x00) &&\n            mcpWrite(MCP_GPPUA, 0x00) && mcpWrite(MCP_GPPUB, COL_MASK) &&\n            mcpWrite(MCP_OLATB, 0x00) && mcpWrite(MCP_IODIRB, COL_MASK) &&\n            mcpWrite(MCP_OLATA, 0x00) && mcpWrite(MCP_IODIRA, 0x00);\n  uint8_t v = 0;\n  return ok && mcpRead(MCP_IODIRB, v) && v == COL_MASK;\n}\n\n// Tra ve: -1 khong co phim, -2 loi I2C, >= 0 la chi so r * 6 + c\nint scanMatrixOnce() {\n  uint8_t cols = 0xFF;\n  if (!mcpRead(MCP_GPIOB, cols)) return -2;\n  if (((uint8_t)~cols & COL_MASK) == 0) return -1;\n\n  int found = -1;\n  for (uint8_t r = 0; r < KEY_ROWS && found == -1; r++) {\n    // Chi hang r keo LOW. GPA7 luon de output (khuyen cao datasheet MCP23017), cac hang khac tha noi.\n    uint8_t dir  = (uint8_t)(0x7F & ~(1u << r));\n    uint8_t olat = (uint8_t)~(1u << r);\n    if (!mcpWrite(MCP_IODIRA, dir) || !mcpWrite(MCP_OLATA, olat)) { found = -2; break; }\n    delayMicroseconds(40);\n    if (!mcpRead(MCP_GPIOB, cols)) { found = -2; break; }\n    uint8_t low = (uint8_t)~cols & COL_MASK;\n    for (uint8_t c = 0; c < KEY_COLS && low; c++) {\n      if (low & (1u << c)) { found = r * KEY_COLS + c; break; }\n    }\n  }\n  mcpWrite(MCP_IODIRA, 0x00);\n  mcpWrite(MCP_OLATA, 0x00);\n  return found;\n}\n\n// =====================================================================\n// 5. CAMERA OV2640\n// =====================================================================\nbool initCamera() {\n  camera_config_t config = {};\n  config.ledc_channel = LEDC_CHANNEL_0;\n  config.ledc_timer   = LEDC_TIMER_0;\n  config.pin_d0 = Y2_GPIO_NUM;  config.pin_d1 = Y3_GPIO_NUM;\n  config.pin_d2 = Y4_GPIO_NUM;  config.pin_d3 = Y5_GPIO_NUM;\n  config.pin_d4 = Y6_GPIO_NUM;  config.pin_d5 = Y7_GPIO_NUM;\n  config.pin_d6 = Y8_GPIO_NUM;  config.pin_d7 = Y9_GPIO_NUM;\n  config.pin_xclk  = XCLK_GPIO_NUM;  config.pin_pclk = PCLK_GPIO_NUM;\n  config.pin_vsync = VSYNC_GPIO_NUM; config.pin_href = HREF_GPIO_NUM;\n  config.pin_sccb_sda = SIOD_GPIO_NUM; config.pin_sccb_scl = SIOC_GPIO_NUM;\n  config.pin_pwdn  = PWDN_GPIO_NUM;  config.pin_reset = RESET_GPIO_NUM;\n  config.xclk_freq_hz = 20000000;\n  config.pixel_format = PIXFORMAT_JPEG;\n  config.frame_size   = FRAMESIZE_XGA;     // Cap phat bo dem theo do phan giai lon nhat se dung\n  config.jpeg_quality = 12;\n  config.fb_count     = 2;\n  config.fb_location  = CAMERA_FB_IN_PSRAM;\n  config.grab_mode    = CAMERA_GRAB_LATEST;\n\n  camInitErr = esp_camera_init(&config);\n  if (camInitErr != ESP_OK) return false;\n  sensor_t* s = esp_camera_sensor_get();\n  if (s) s->set_framesize(s, FRAMESIZE_SVGA);\n  return true;\n}\n\ncamera_fb_t* grabFreshFrame(framesize_t fs) {\n  sensor_t* s = esp_camera_sensor_get();\n  if (!s) return nullptr;\n  if (s->status.framesize != fs) {\n    s->set_framesize(s, fs);\n    delay(150);\n  }\n  for (int i = 0; i < 2; i++) {             // Bo 2 khung cu dang nam trong bo dem\n    camera_fb_t* old = esp_camera_fb_get();\n    if (old) esp_camera_fb_return(old);\n  }\n  return esp_camera_fb_get();\n}\n\nbool jpegValid(const camera_fb_t* fb) {\n  return fb && fb->len > 3000 &&\n         fb->buf[0] == 0xFF && fb->buf[1] == 0xD8 &&\n         fb->buf[fb->len - 2] == 0xFF && fb->buf[fb->len - 1] == 0xD9;\n}\n\n// =====================================================================\n// 6. TU KIEM THU PHAN CUNG (4 BUOC)\n// =====================================================================\nbool testPSRAM() {\n  if (!psramFound()) return false;\n  const size_t testBytes = 256 * 1024;\n  uint8_t* buf = (uint8_t*)ps_malloc(testBytes);\n  if (!buf) return false;\n  for (size_t i = 0; i < testBytes; i++) buf[i] = (i & 1) ? 0xAA : 0x55;\n  bool pass = true;\n  for (size_t i = 0; i < testBytes; i++) {\n    if (buf[i] != ((i & 1) ? 0xAA : 0x55)) { pass = false; break; }\n  }\n  free(buf);\n  return pass;\n}\n\nvoid runBootSelfTest() {\n  logf(\"\\n=== CASIO fx-880BTG AI %s BOOT & SELF-TEST ===\\n\", FW_VERSION);\n\n  psramOK = testPSRAM();\n  logf(\"[1/4] OPI PSRAM (8MB): %s (%u KB)\\n\", psramOK ? \"PASS\" : \"FAIL (Tools > PSRAM = OPI PSRAM)\",\n       (unsigned)(ESP.getPsramSize() / 1024));\n\n  Wire.begin(I2C_SDA, I2C_SCL, I2C_FREQ_HZ);\n  bool began = display.begin(SSD1306_SWITCHCAPVCC, OLED_ADDR, true, false);  // xung RES, giu nguyen Wire\n  Wire.beginTransmission(OLED_ADDR);\n  oledOK = began && (Wire.endTransmission() == 0);\n  if (oledOK) {\n    display.setTextWrap(false);\n    display.clearDisplay();\n    display.display();\n  }\n  logf(\"[2/4] OLED 2.42\\\" (0x3C): %s\\n\", oledOK ? \"PASS\" : \"FAIL\");\n\n  mcpOK = initMCP23017();\n  logf(\"[3/4] MCP23017 (0x20): %s\\n\", mcpOK ? \"PASS\" : \"WARN (Khong tim thay 0x20)\");\n\n  camOK = initCamera();\n  if (camOK) {\n    camera_fb_t* fb = grabFreshFrame(FRAMESIZE_SVGA);\n    camOK = jpegValid(fb);\n    bootTestJpegBytes = fb ? fb->len : 0;\n    if (fb) esp_camera_fb_return(fb);\n  }\n  if (camOK) {\n    logf(\"[4/4] Camera OV2640: PASS (Frame: %u bytes)\\n\", (unsigned)bootTestJpegBytes);\n  } else {\n    logf(\"[4/4] Camera OV2640: FAIL (ma loi 0x%X %s, Frame: %u bytes)\\n\", (unsigned)camInitErr,\n         esp_err_to_name(camInitErr), (unsigned)bootTestJpegBytes);\n  }\n}\n\n// =====================================================================\n// 7. CHUYEN TIENG VIET CO DAU / KY TU TOAN -> ASCII\n// =====================================================================\nstatic void appendSpaceOnce(String& out) {\n  if (out.length() == 0 || out[out.length() - 1] != ' ') out += ' ';\n}\n\nString sanitizeASCII(const String& raw) {\n  String out;\n  out.reserve(raw.length());\n  size_t len = raw.length();\n  for (size_t i = 0; i < len; i++) {\n    uint8_t c = (uint8_t)raw[i];\n    if (c == '\\r' || c == '*' || c == '#' || c == '\\x60') continue;\n    if (c == '\\n' || c == '\\t' || (c >= 32 && c <= 126)) {\n      out += (c == '\\t') ? ' ' : (char)c;\n    } else if ((c & 0xE0) == 0xC0 && i + 1 < len) {\n      uint16_t cp = ((c & 0x1F) << 6) | ((uint8_t)raw[i + 1] & 0x3F);\n      i += 1;\n      if (cp >= 0x0300 && cp <= 0x036F) continue;                       // dau to hop: bo qua\n      if ((cp >= 0x00C0 && cp <= 0x00C5) || cp == 0x0102) out += 'A';\n      else if ((cp >= 0x00E0 && cp <= 0x00E5) || cp == 0x0103) out += 'a';\n      else if (cp == 0x0110) out += 'D';\n      else if (cp == 0x0111) out += 'd';\n      else if (cp >= 0x00C8 && cp <= 0x00CB) out += 'E';\n      else if (cp >= 0x00E8 && cp <= 0x00EB) out += 'e';\n      else if ((cp >= 0x00CC && cp <= 0x00CF) || cp == 0x0128) out += 'I';\n      else if ((cp >= 0x00EC && cp <= 0x00EF) || cp == 0x0129) out += 'i';\n      else if ((cp >= 0x00D2 && cp <= 0x00D6) || cp == 0x01A0) out += 'O';\n      else if ((cp >= 0x00F2 && cp <= 0x00F6) || cp == 0x01A1) out += 'o';\n      else if ((cp >= 0x00D9 && cp <= 0x00DC) || cp == 0x0168 || cp == 0x01AF) out += 'U';\n      else if ((cp >= 0x00F9 && cp <= 0x00FC) || cp == 0x0169 || cp == 0x01B0) out += 'u';\n      else if (cp == 0x00DD) out += 'Y';\n      else if (cp == 0x00FD) out += 'y';\n      else if (cp == 0x00B1) out += \"+/-\";\n      else if (cp == 0x00D7) out += 'x';\n      else if (cp == 0x00F7) out += '/';\n      else if (cp == 0x00B2) out += \"^2\";\n      else if (cp == 0x00B3) out += \"^3\";\n      else if (cp == 0x00B0) out += \" do\";\n      else if (cp == 0x00B7) out += '*';\n      else if (cp == 0x03C0) out += \"pi\";\n      else appendSpaceOnce(out);\n    } else if ((c & 0xF0) == 0xE0 && i + 2 < len) {\n      uint16_t cp = ((c & 0x0F) << 12) | (((uint8_t)raw[i + 1] & 0x3F) << 6) | ((uint8_t)raw[i + 2] & 0x3F);\n      i += 2;\n      if (cp >= 0x1EA0 && cp <= 0x1EB7) out += ((cp % 2 == 0) ? 'A' : 'a');\n      else if (cp >= 0x1EB8 && cp <= 0x1EC7) out += ((cp % 2 == 0) ? 'E' : 'e');\n      else if (cp == 0x1EC8 || cp == 0x1ECA) out += 'I';\n      else if (cp == 0x1EC9 || cp == 0x1ECB) out += 'i';\n      else if (cp >= 0x1ECC && cp <= 0x1EE3) out += ((cp % 2 == 0) ? 'O' : 'o');\n      else if (cp >= 0x1EE4 && cp <= 0x1EF1) out += ((cp % 2 == 0) ? 'U' : 'u');\n      else if (cp >= 0x1EF2 && cp <= 0x1EF9) out += ((cp % 2 == 0) ? 'Y' : 'y');\n      else if (cp == 0x2013 || cp == 0x2014 || cp == 0x2212) out += '-';\n      else if (cp == 0x2018 || cp == 0x2019) out += '\\'';\n      else if (cp == 0x201C || cp == 0x201D) out += '\"';\n      else if (cp == 0x2026) out += \"...\";\n      else if (cp == 0x2192) out += \"->\";\n      else if (cp == 0x21D2) out += \"=>\";\n      else if (cp == 0x2264) out += \"<=\";\n      else if (cp == 0x2265) out += \">=\";\n      else if (cp == 0x2260) out += \"!=\";\n      else if (cp == 0x2248) out += \"~\";\n      else if (cp == 0x221A) out += \"sqrt\";\n      else if (cp == 0x221E) out += \"inf\";\n      else appendSpaceOnce(out);\n    } else if ((c & 0xF8) == 0xF0 && i + 3 < len) {\n      i += 3;                                                              // emoji/ky tu 4 byte: bo qua\n    }\n  }\n  return out;\n}\n\n// Ma hoa Base64 (RFC 4648) truc tiep vao bo dem dich. Tra ve so ky tu da ghi.\nsize_t base64Encode(const uint8_t* src, size_t len, uint8_t* dst) {\n  static const char T[] = \"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/\";\n  size_t o = 0;\n  size_t i = 0;\n  for (; i + 2 < len; i += 3) {\n    uint32_t v = ((uint32_t)src[i] << 16) | ((uint32_t)src[i + 1] << 8) | src[i + 2];\n    dst[o++] = T[(v >> 18) & 63];\n    dst[o++] = T[(v >> 12) & 63];\n    dst[o++] = T[(v >> 6) & 63];\n    dst[o++] = T[v & 63];\n  }\n  if (i < len) {\n    uint32_t v = (uint32_t)src[i] << 16;\n    if (i + 1 < len) v |= (uint32_t)src[i + 1] << 8;\n    dst[o++] = T[(v >> 18) & 63];\n    dst[o++] = T[(v >> 12) & 63];\n    dst[o++] = (i + 1 < len) ? T[(v >> 6) & 63] : '=';\n    dst[o++] = '=';\n  }\n  return o;\n}\n\nString jsonEscape(const char* s) {\n  String out;\n  for (const char* p = s; *p; p++) {\n    char ch = *p;\n    if (ch == '\"' || ch == '\\\\') { out += '\\\\'; out += ch; }\n    else if (ch == '\\n') out += \"\\\\n\";\n    else if ((uint8_t)ch < 0x20) out += ' ';\n    else out += ch;\n  }\n  return out;\n}\n\nString htmlEscape(const String& s) {\n  String out;\n  out.reserve(s.length() + 8);\n  for (size_t i = 0; i < s.length(); i++) {\n    char ch = s[i];\n    if (ch == '&') out += \"&amp;\";\n    else if (ch == '<') out += \"&lt;\";\n    else if (ch == '>') out += \"&gt;\";\n    else if (ch == '\"') out += \"&quot;\";\n    else if (ch == '\\'') out += \"&#39;\";\n    else out += ch;\n  }\n  return out;\n}\n\n// =====================================================================\n// 8. BO TINH BIEU THUC (DEG): + - * / ^ ( ) sqrt sin cos tan log ln pi Ans E, nhan ngam\n// =====================================================================\nstruct Parser {\n  const char* s;\n  int  i;\n  bool syntaxErr;\n  bool mathErr;\n};\n\ndouble parseExpr(Parser& p);\ndouble parseUnary(Parser& p);\n\nstatic bool startsWithTok(const Parser& p, const char* t) {\n  return strncmp(p.s + p.i, t, strlen(t)) == 0;\n}\n\nstatic bool startsPrimary(const Parser& p) {\n  char ch = p.s[p.i];\n  return isdigit((unsigned char)ch) || ch == '.' || ch == '(' ||\n         startsWithTok(p, \"pi\") || startsWithTok(p, \"Ans\") || startsWithTok(p, \"sqrt(\") ||\n         startsWithTok(p, \"sin(\") || startsWithTok(p, \"cos(\") || startsWithTok(p, \"tan(\") ||\n         startsWithTok(p, \"log(\") || startsWithTok(p, \"ln(\");\n}\n\nstatic void expectClose(Parser& p) {\n  if (p.s[p.i] == ')') p.i++;\n  else if (p.s[p.i] != '\\0') p.syntaxErr = true;   // Casio tu dong dong ngoac o cuoi bieu thuc\n}\n\nstatic double cleanTrig(double v) {\n  return (fabs(v) < 1e-12) ? 0.0 : v;\n}\n\ndouble parsePrimary(Parser& p) {\n  char ch = p.s[p.i];\n  if (isdigit((unsigned char)ch) || ch == '.') {\n    char* end = nullptr;\n    double v = strtod(p.s + p.i, &end);\n    if (end == p.s + p.i || *end == '.' || isdigit((unsigned char)*end)) { p.syntaxErr = true; return 0; }\n    p.i = (int)(end - p.s);\n    return v;\n  }\n  if (startsWithTok(p, \"pi\"))  { p.i += 2; return M_PI; }\n  if (startsWithTok(p, \"Ans\")) { p.i += 3; return lastAns; }\n  if (ch == '(') {\n    p.i++;\n    double v = parseExpr(p);\n    expectClose(p);\n    return v;\n  }\n  static const char* funcs[] = {\"sqrt(\", \"sin(\", \"cos(\", \"tan(\", \"log(\", \"ln(\"};\n  for (int f = 0; f < 6; f++) {\n    if (!startsWithTok(p, funcs[f])) continue;\n    p.i += strlen(funcs[f]);\n    double x = parseExpr(p);\n    expectClose(p);\n    double rad = x * M_PI / 180.0;\n    switch (f) {\n      case 0: if (x < 0) { p.mathErr = true; return NAN; } return sqrt(x);\n      case 1: return cleanTrig(sin(rad));\n      case 2: return cleanTrig(cos(rad));\n      case 3: if (fabs(cos(rad)) < 1e-12) { p.mathErr = true; return NAN; } return cleanTrig(tan(rad));\n      case 4: if (x <= 0) { p.mathErr = true; return NAN; } return log10(x);\n      default: if (x <= 0) { p.mathErr = true; return NAN; } return log(x);\n    }\n  }\n  p.syntaxErr = true;\n  return 0;\n}\n\ndouble parsePower(Parser& p) {\n  double base = parsePrimary(p);\n  if (!p.syntaxErr && p.s[p.i] == '^') {\n    p.i++;\n    double e = parseUnary(p);\n    base = pow(base, e);\n  }\n  return base;\n}\n\ndouble parseUnary(Parser& p) {\n  if (p.s[p.i] == '-') { p.i++; return -parseUnary(p); }\n  if (p.s[p.i] == '+') { p.i++; return parseUnary(p); }\n  return parsePower(p);\n}\n\ndouble parseTerm(Parser& p) {\n  double v = parseUnary(p);\n  while (!p.syntaxErr && !p.mathErr) {\n    char ch = p.s[p.i];\n    if (ch == '*' || ch == '/') {\n      p.i++;\n      double r = parseUnary(p);\n      if (ch == '/') {\n        if (r == 0.0) { p.mathErr = true; return NAN; }\n        v /= r;\n      } else {\n        v *= r;\n      }\n    } else if (startsPrimary(p)) {\n      v *= parsePower(p);                         // nhan ngam: 2pi, 3(4+1), 2sin(30)\n    } else {\n      break;\n    }\n  }\n  return v;\n}\n\ndouble parseExpr(Parser& p) {\n  double v = parseTerm(p);\n  while (!p.syntaxErr && !p.mathErr && (p.s[p.i] == '+' || p.s[p.i] == '-')) {\n    char op = p.s[p.i++];\n    double r = parseTerm(p);\n    v = (op == '+') ? v + r : v - r;\n  }\n  return v;\n}\n\n// Tra ve 0 = OK, 1 = Syntax ERROR, 2 = Math ERROR\nint evaluateExpression(const String& expr, double& out) {\n  Parser p = {expr.c_str(), 0, false, false};\n  out = parseExpr(p);\n  if (!p.syntaxErr && p.s[p.i] != '\\0') p.syntaxErr = true;\n  if (p.syntaxErr) return 1;\n  if (p.mathErr || isnan(out) || isinf(out)) return 2;\n  if (out == 0.0) out = 0.0;                      // bo dau -0\n  return 0;\n}\n\nString formatNumber(double v) {\n  char buf[24];\n  snprintf(buf, sizeof(buf), \"%.10g\", v);\n  return String(buf);\n}\n\nvoid calcClear() {\n  calcExpr = \"\";\n  calcTokCount = 0;\n  calcResult = \"0\";\n  justEvaluated = false;\n}\n\nvoid calcAppend(const char* tok) {\n  bool isOperator = (strlen(tok) == 1 && strchr(\"+-*/^\", tok[0]) != nullptr);\n  if (justEvaluated) {\n    calcExpr = \"\";\n    calcTokCount = 0;\n    if (isOperator) {                             // nhu Casio: phep toan tiep noi tren ket qua (Ans)\n      calcExpr = \"Ans\";\n      calcTokLen[calcTokCount++] = 3;\n    }\n    justEvaluated = false;\n  }\n  size_t n = strlen(tok);\n  if ((int)(calcExpr.length() + n) > CALC_MAX_LEN || calcTokCount >= CALC_MAX_TOKENS) return;\n  calcExpr += tok;\n  calcTokLen[calcTokCount++] = (uint8_t)n;\n}\n\nvoid calcDelete() {\n  if (justEvaluated) { justEvaluated = false; }\n  if (calcTokCount == 0) return;\n  uint8_t n = calcTokLen[--calcTokCount];\n  calcExpr.remove(calcExpr.length() - n);\n}\n\nvoid calcEvaluate() {\n  if (calcExpr.length() == 0) return;\n  double v = 0;\n  int rc = evaluateExpression(calcExpr, v);\n  if (rc == 1) calcResult = \"Syntax ERROR\";\n  else if (rc == 2) calcResult = \"Math ERROR\";\n  else { lastAns = v; calcResult = formatNumber(v); }\n  justEvaluated = true;\n  logf(\"[CALC] %s = %s\\n\", calcExpr.c_str(), calcResult.c_str());\n}\n\nconst char* calcTokenForKey(const String& key) {\n  static char single[2] = {0, 0};\n  if (key.length() == 1 && strchr(\"0123456789.+-*/()\", key[0]) != nullptr) {\n    single[0] = key[0];\n    return single;\n  }\n  if (key == \"SIN\") return \"sin(\";\n  if (key == \"COS\") return \"cos(\";\n  if (key == \"TAN\") return \"tan(\";\n  if (key == \"LOG\") return \"log(\";\n  if (key == \"LN\")  return \"ln(\";\n  if (key == \"SQR\") return \"sqrt(\";\n  if (key == \"POW\") return \"^\";\n  if (key == \"PI\")  return \"pi\";\n  if (key == \"ANS\") return \"Ans\";\n  if (key == \"EXP\") return \"E\";\n  return nullptr;\n}\n\n// =====================================================================\n// 9. GIAO DIEN OLED 128x64\n// =====================================================================\nvoid drawHeader(const char* title) {\n  display.clearDisplay();\n  display.setTextSize(1);\n  display.setTextColor(SSD1306_WHITE);\n  display.setCursor(0, 0);\n  display.print(title);\n  if (shiftArmed) {\n    display.setCursor(98, 0);\n    display.print('S');\n  }\n  display.setCursor(110, 0);\n  display.print((WiFi.status() == WL_CONNECTED) ? \"[W]\" : \"[X]\");\n  display.drawLine(0, 10, 127, 10, SSD1306_WHITE);\n}\n\nvoid drawCalcScreen() {\n  if (!oledOK) return;\n  drawHeader(\"fx-880BTG DEG\");\n  display.setCursor(0, 16);\n  String showExpr = (calcExpr.length() > (size_t)OLED_COLS) ? calcExpr.substring(calcExpr.length() - OLED_COLS) : calcExpr;\n  display.print(showExpr);\n  uint8_t size = (calcResult.length() <= 10) ? 2 : 1;\n  display.setTextSize(size);\n  int16_t x1, y1;\n  uint16_t w, h;\n  display.getTextBounds(calcResult, 0, 0, &x1, &y1, &w, &h);\n  int rx = (w < 127) ? (127 - w) : 0;\n  display.setCursor(rx, (size == 2) ? 44 : 50);\n  display.print(calcResult);\n  display.setTextSize(1);\n  display.display();\n}\n\nvoid drawMenu(const char* title, const char* const* items, int count, const char* footer) {\n  if (!oledOK) return;\n  drawHeader(title);\n  for (int i = 0; i < count; i++) {\n    display.setCursor(0, 13 + i * 9);\n    display.print(items[i]);\n  }\n  display.setCursor(0, 56);\n  display.print(footer);\n  display.display();\n}\n\nvoid drawHomeMenu() {\n  static const char* const items[] = {\"1 May tinh (CALC)\", \"2 Camera AI\", \"3 Lich su AI\", \"4 Cai dat & Test\"};\n  drawMenu(\"HOME\", items, 4, \"BACK: quay lai\");\n}\n\nvoid drawSettingsMenu() {\n  static const char* const items[] = {\"1 Wi-Fi/API Key/Model\", \"2 Test Camera\", \"3 Xoa Wi-Fi cu\", \"4 Do toa do phim\"};\n  drawMenu(\"SETTINGS\", items, 4, \"BACK: quay lai\");\n}\n\nvoid drawAICamScreen() {\n  if (!oledOK) return;\n  drawHeader(\"AI CAM\");\n  display.setCursor(0, 13);\n  display.print(\"Che do:\");\n  display.setCursor(0, 22);\n  display.print(promptLabels[promptModeIdx]);\n  display.setCursor(0, 34);\n  display.print(\"EXE/OK: chup SVGA\");\n  display.setCursor(0, 43);\n  display.print(\"SHIFT+EXE: chup XGA\");\n  display.setCursor(0, 56);\n  display.print(\"TOOLS:doi BACK:thoat\");\n  display.display();\n}\n\nvoid wrapText(const String& t) {\n  wrapCount = 0;\n  int len = t.length();\n  int i = 0;\n  while (i < len && wrapCount < AI_MAX_LINES) {\n    if (t[i] == '\\n') {\n      wrapStart[wrapCount] = i;\n      wrapLen[wrapCount++] = 0;\n      i++;\n      continue;\n    }\n    int end = i;\n    int lastSpace = -1;\n    while (end < len && t[end] != '\\n' && end - i < OLED_COLS) {\n      if (t[end] == ' ') lastSpace = end;\n      end++;\n    }\n    int cut = end;\n    if (end < len && t[end] != '\\n' && t[end] != ' ' && lastSpace > i) cut = lastSpace;\n    wrapStart[wrapCount] = i;\n    wrapLen[wrapCount++] = (uint8_t)(cut - i);\n    i = cut;\n    if (i < len && t[i] == '\\n') i++;\n    while (i < len && t[i] == ' ') i++;\n  }\n}\n\nvoid drawWrappedPage(const String& text, const char* header) {\n  if (!oledOK) return;\n  drawHeader(header);\n  for (int k = 0; k < AI_LINES_PER_PAGE; k++) {\n    int ln = aiScrollLine + k;\n    if (ln >= wrapCount) break;\n    display.setCursor(0, 12 + k * 8);\n    for (int j = 0; j < wrapLen[ln]; j++) display.write(text[wrapStart[ln] + j]);\n  }\n  display.display();\n}\n\nint totalPages() {\n  return (wrapCount + AI_LINES_PER_PAGE - 1) / AI_LINES_PER_PAGE;\n}\n\nvoid drawAIResult() {\n  char hdr[24];\n  int pages = totalPages();\n  snprintf(hdr, sizeof(hdr), \"AI %s %d/%d\", useXGA ? \"XGA\" : \"SVGA\",\n           pages ? aiScrollLine / AI_LINES_PER_PAGE + 1 : 0, pages);\n  drawWrappedPage(aiResponse, hdr);\n}\n\nvoid drawHistory() {\n  if (!oledOK) return;\n  if (historyCount == 0) {\n    drawHeader(\"LICH SU AI\");\n    display.setCursor(0, 24);\n    display.print(\"Chua co cau tra loi\");\n    display.setCursor(0, 56);\n    display.print(\"BACK: quay lai\");\n    display.display();\n    return;\n  }\n  char hdr[24];\n  int pages = totalPages();\n  snprintf(hdr, sizeof(hdr), \"LS %d/%d p%d/%d\", historyIdx + 1, historyCount,\n           pages ? aiScrollLine / AI_LINES_PER_PAGE + 1 : 0, pages);\n  drawWrappedPage(history[historyIdx].text, hdr);\n}\n\nvoid drawKeyTestScreen(const char* lastKey, int r, int c) {\n  if (!oledOK) return;\n  display.clearDisplay();\n  display.drawRect(0, 0, 128, 64, SSD1306_WHITE);\n  display.setTextSize(1);\n  display.setTextColor(SSD1306_WHITE);\n  display.setCursor(4, 3);\n  display.print(\"HW SELF-TEST \" FW_VERSION);\n  display.drawLine(0, 13, 127, 13, SSD1306_WHITE);\n  display.setCursor(4, 17);\n  display.printf(\"PSRAM: %s (%uMB)\", psramOK ? \"OK\" : \"ERR\", (unsigned)(ESP.getPsramSize() / (1024 * 1024)));\n  display.setCursor(4, 27);\n  if (camOK) display.printf(\"CAM  : OK (%uKB)\", (unsigned)(bootTestJpegBytes / 1024));\n  else       display.printf(\"CAM  : ERR 0x%X\", (unsigned)camInitErr);\n  display.setCursor(4, 37);\n  display.printf(\"MCP  : %s | WiFi:%s\", mcpOK ? \"OK\" : \"NO\", (WiFi.status() == WL_CONNECTED) ? \"OK\" : \"--\");\n  display.setCursor(4, 49);\n  if (r >= 0) display.printf(\"%s [%d,%d] #%lu\", lastKey, r, c, (unsigned long)testKeyCount);\n  else        display.print(\"Giu AC 1.5s: Thoat\");\n  display.display();\n}\n\nvoid drawPortalScreen() {\n  if (!oledOK) return;\n  display.clearDisplay();\n  display.setTextSize(1);\n  display.setTextColor(SSD1306_WHITE);\n  display.setCursor(0, 0);\n  display.print(\"WIFI: \");\n  display.print(AP_SSID);\n  display.setCursor(0, 10);\n  display.print(\"PASS: \");\n  display.print(apPassword);\n  display.setCursor(0, 20);\n  display.print(\"WEB : \");\n  display.print(WiFi.softAPIP().toString());\n  display.drawLine(0, 31, 127, 31, SSD1306_WHITE);\n  display.setCursor(0, 36);\n  display.print(\"Nhap Wi-Fi, API Key,\");\n  display.setCursor(0, 45);\n  display.print(\"Model roi bam Luu.\");\n  display.setCursor(0, 56);\n  display.print(\"AC/BACK: huy bo\");\n  display.display();\n}\n\nvoid showStatusBanner(const char* line1, const char* line2) {\n  logf(\"[UI] %s - %s\\n\", line1, line2);\n  if (!oledOK) return;\n  display.clearDisplay();\n  display.drawRect(0, 12, 128, 40, SSD1306_WHITE);\n  display.setTextSize(1);\n  display.setTextColor(SSD1306_WHITE);\n  display.setCursor(6, 20);\n  display.print(line1);\n  display.setCursor(6, 34);\n  display.print(line2);\n  display.display();\n}\n\nvoid redraw() {\n  switch (currentMode) {\n    case MODE_CALC:      drawCalcScreen(); break;\n    case MODE_HOME:      drawHomeMenu(); break;\n    case MODE_AI_CAM:    drawAICamScreen(); break;\n    case MODE_AI_RESULT: drawAIResult(); break;\n    case MODE_HISTORY:   drawHistory(); break;\n    case MODE_SETTINGS:  drawSettingsMenu(); break;\n    case MODE_KEYTEST:   drawKeyTestScreen(\"\", -1, -1); break;\n    case MODE_PORTAL:    drawPortalScreen(); break;\n  }\n}\n\nvoid goMode(AppMode m) {\n  currentMode = m;\n  redraw();\n}\n\nvoid openHistory(int idx) {\n  historyIdx = idx;\n  aiScrollLine = 0;\n  if (historyCount > 0) wrapText(history[historyIdx].text);\n  else wrapCount = 0;\n  goMode(MODE_HISTORY);\n}\n\nvoid showAIText(const String& text) {\n  aiResponse = text;\n  aiScrollLine = 0;\n  wrapText(aiResponse);\n  goMode(MODE_AI_RESULT);\n}\n\nvoid pushHistory(const String& text) {\n  for (int i = HISTORY_SIZE - 1; i > 0; i--) history[i] = history[i - 1];\n  history[0].text = text;\n  history[0].prompt = (uint8_t)promptModeIdx;\n  history[0].xga = useXGA;\n  if (historyCount < HISTORY_SIZE) historyCount++;\n}\n\n// =====================================================================\n// 10. CHUP ANH & GUI GEMINI API (BO DEM DUY NHAT TRONG OPI PSRAM)\n// =====================================================================\nint postGemini(const char* model, const uint8_t* body, size_t len, String& resp) {\n  WiFiClientSecure client;\n  client.setCACert(GOOGLE_ROOT_CA);\n  HTTPClient http;\n  http.setConnectTimeout(15000);\n  http.setTimeout(30000);\n  String url = String(GEMINI_BASE_URL) + model + \":generateContent\";\n  if (!http.begin(client, url)) return HTTPC_ERROR_CONNECTION_REFUSED;\n  http.addHeader(\"Content-Type\", \"application/json\");\n  http.addHeader(\"x-goog-api-key\", geminiKey);\n  int code = http.POST((uint8_t*)body, len);\n  resp = (code > 0) ? http.getString() : String();\n  http.end();\n  return code;\n}\n\nString parseGeminiResponse(const String& json, int httpCode) {\n  JsonDocument filter;\n  filter[\"candidates\"][0][\"content\"][\"parts\"][0][\"text\"] = true;\n  filter[\"candidates\"][0][\"finishReason\"] = true;\n  filter[\"promptFeedback\"][\"blockReason\"] = true;\n  filter[\"error\"][\"message\"] = true;\n\n  JsonDocument doc;\n  DeserializationError err = deserializeJson(doc, json, DeserializationOption::Filter(filter));\n  if (httpCode != 200) {\n    String msg = err ? String(\"\") : sanitizeASCII(String(doc[\"error\"][\"message\"] | \"\"));\n    if (msg.length() > 200) msg = msg.substring(0, 200);\n    return \"Loi HTTP \" + String(httpCode) + \".\\n\" + msg + \"\\nKiem tra Wi-Fi, API Key va Model (SETTINGS > 1).\";\n  }\n  if (err) return String(\"Loi doc JSON: \") + err.c_str();\n\n  String text;\n  JsonArrayConst parts = doc[\"candidates\"][0][\"content\"][\"parts\"].as<JsonArrayConst>();\n  for (JsonVariantConst part : parts) text += String(part[\"text\"] | \"\");\n  if (text.length() == 0) {\n    const char* block  = doc[\"promptFeedback\"][\"blockReason\"] | \"\";\n    const char* finish = doc[\"candidates\"][0][\"finishReason\"] | \"\";\n    return String(\"AI khong tra loi (\") + (*block ? block : finish) + \").\\nChup lai ro hon.\";\n  }\n  text = sanitizeASCII(text);\n  text.trim();\n  if (text.length() > AI_TEXT_MAX) text = text.substring(0, AI_TEXT_MAX);\n  return text;\n}\n\nvoid abortCapture(const char* l1, const char* l2) {\n  showStatusBanner(l1, l2);\n  delay(1500);\n  goMode(currentMode == MODE_AI_RESULT ? MODE_AI_RESULT : MODE_AI_CAM);\n}\n\nvoid captureAndSolveAI(bool xga) {\n  if (!camOK)                            { abortCapture(\"LOI CAMERA OV2640!\", \"Kiem tra cap 24 chan\"); return; }\n  if (WiFi.status() != WL_CONNECTED)     { abortCapture(\"CHUA CO WI-FI! [X]\", \"SETTINGS > 1 de cai\"); return; }\n  if (geminiKey.length() < 20)           { abortCapture(\"THIEU API KEY!\", \"SETTINGS > 1 de nhap\"); return; }\n\n  useXGA = xga;\n  uint32_t t0 = millis();\n  showStatusBanner(\"DANG CHUP ANH...\", xga ? \"XGA 1024x768\" : \"SVGA 800x600\");\n  camera_fb_t* fb = grabFreshFrame(xga ? FRAMESIZE_XGA : FRAMESIZE_SVGA);\n  if (!jpegValid(fb)) {\n    if (fb) esp_camera_fb_return(fb);\n    abortCapture(\"CHUP THAT BAI!\", \"Thu bam chup lai\");\n    return;\n  }\n\n  String prefix = String(\"{\\\"contents\\\":[{\\\"parts\\\":[{\\\"text\\\":\\\"\") + jsonEscape(promptTexts[promptModeIdx]) +\n                  \"\\\"},{\\\"inline_data\\\":{\\\"mime_type\\\":\\\"image/jpeg\\\",\\\"data\\\":\\\"\";\n  const char* suffix = \"\\\"}}]}]}\";\n  size_t prefixLen = prefix.length();\n  size_t suffixLen = strlen(suffix);\n  size_t b64Len    = 4 * ((fb->len + 2) / 3);\n  size_t total     = prefixLen + b64Len + suffixLen;\n  size_t jpegBytes = fb->len;\n\n  uint8_t* body = (uint8_t*)ps_malloc(total + 1);\n  if (!body) {\n    esp_camera_fb_return(fb);\n    abortCapture(\"LOI BO NHO PSRAM!\", \"Bat OPI PSRAM 8MB\");\n    return;\n  }\n  memcpy(body, prefix.c_str(), prefixLen);\n  size_t olen = base64Encode(fb->buf, fb->len, body + prefixLen);\n  esp_camera_fb_return(fb);\n  if (olen != b64Len) {\n    free(body);\n    abortCapture(\"LOI MA HOA ANH!\", \"Thu bam chup lai\");\n    return;\n  }\n  memcpy(body + prefixLen + b64Len, suffix, suffixLen);\n  body[total] = '\\0';\n\n  showStatusBanner(\"DANG HOI GEMINI...\", modelName.c_str());\n  String resp;\n  int code = postGemini(modelName.c_str(), body, total, resp);\n  String usedModel = modelName;\n  if (code == 404) {\n    for (size_t m = 0; m < FALLBACK_COUNT; m++) {\n      if (modelName == FALLBACK_MODELS[m]) continue;\n      showStatusBanner(\"DOI MODEL DU PHONG\", FALLBACK_MODELS[m]);\n      code = postGemini(FALLBACK_MODELS[m], body, total, resp);\n      usedModel = FALLBACK_MODELS[m];\n      if (code != 404) break;\n    }\n    if (code == 200 && usedModel != modelName) {\n      modelName = usedModel;\n      prefs.begin(PREF_NS, false);\n      prefs.putString(\"model\", modelName);\n      prefs.end();\n    }\n  }\n  free(body);\n\n  logf(\"[AI] model=%s HTTP=%d jpeg=%u bytes body=%u bytes t=%lu ms\\n\", usedModel.c_str(), code,\n       (unsigned)jpegBytes, (unsigned)total, (unsigned long)(millis() - t0));\n\n  String text;\n  if (code <= 0) text = \"Loi ket noi: \" + HTTPClient::errorToString(code) + \"\\nKiem tra song Wi-Fi 4G.\";\n  else text = parseGeminiResponse(resp, code);\n  if (code == 200) pushHistory(text);\n  showAIText(text);\n}\n\nvoid testCameraFromSettings() {\n  if (!camOK) camOK = initCamera();\n  if (!camOK) {\n    char l2[24];\n    snprintf(l2, sizeof(l2), \"Ma loi 0x%X\", (unsigned)camInitErr);\n    showStatusBanner(\"Camera OV2640 LOI!\", l2);\n  } else {\n    camera_fb_t* fb = grabFreshFrame(FRAMESIZE_SVGA);\n    bool ok = jpegValid(fb);\n    char l2[24];\n    snprintf(l2, sizeof(l2), \"Frame: %u bytes\", fb ? (unsigned)fb->len : 0u);\n    if (fb) { bootTestJpegBytes = fb->len; esp_camera_fb_return(fb); }\n    showStatusBanner(ok ? \"Camera OV2640 OK!\" : \"Camera OV2640 LOI!\", l2);\n  }\n  delay(2000);\n  goMode(MODE_SETTINGS);\n}\n\n// =====================================================================\n// 11. CONG CAU HINH WI-FI / API KEY / MODEL (192.168.4.1)\n// =====================================================================\nbool validApiKey(const String& k) {\n  if (k.length() < 20 || k.length() > 128) return false;\n  for (size_t i = 0; i < k.length(); i++) {\n    char ch = k[i];\n    if (!isalnum((unsigned char)ch) && ch != '-' && ch != '_' && ch != '.') return false;\n  }\n  return true;\n}\n\nbool validModel(const String& m) {\n  if (m.length() < 3 || m.length() > 48) return false;\n  for (size_t i = 0; i < m.length(); i++) {\n    char ch = m[i];\n    if (!islower((unsigned char)ch) && !isdigit((unsigned char)ch) && ch != '-' && ch != '.') return false;\n  }\n  return true;\n}\n\nString maskedKey() {\n  if (geminiKey.length() < 8) return String(\"chua co\");\n  return String(\"...\") + geminiKey.substring(geminiKey.length() - 4);\n}\n\nvoid sendPortalPage(int status, const String& message) {\n  String html;\n  html.reserve(2600);\n  html += F(\"<!DOCTYPE html><html><head><meta charset='utf-8'>\"\n            \"<meta name='viewport' content='width=device-width,initial-scale=1'><title>Casio AI \" FW_VERSION \"</title>\"\n            \"<style>body{font-family:sans-serif;max-width:420px;margin:16px auto;padding:0 12px;color:#111}\"\n            \"label{display:block;margin-top:12px}input{width:100%;padding:8px;box-sizing:border-box;border:1px solid #999}\"\n            \"button{margin-top:16px;padding:10px 18px;border:1px solid #111;background:#fff}\"\n            \"small{color:#555}.msg{padding:8px;border:1px solid #999;margin:8px 0}</style></head><body>\"\n            \"<h2>Cau hinh Casio fx-880BTG AI</h2>\");\n  if (message.length()) html += \"<div class='msg'>\" + htmlEscape(message) + \"</div>\";\n  html += F(\"<form method='POST' action='/save'>\"\n            \"<label>Ten Wi-Fi (SSID)<input name='ssid' list='nets' maxlength='32' required value='\");\n  html += htmlEscape(wifiSSID);\n  html += F(\"'></label><datalist id='nets'>\");\n  html += ssidOptions;\n  html += F(\"</datalist><label>Mat khau Wi-Fi <small>(de trong = giu mat khau cu; mang mo thi de trong)</small>\"\n            \"<input name='pass' type='password' maxlength='63' autocomplete='off'></label>\"\n            \"<label>Gemini API Key <small>(da luu: \");\n  html += htmlEscape(maskedKey());\n  html += F(\"; de trong = giu)</small><input name='apikey' type='password' maxlength='128' autocomplete='off'></label>\"\n            \"<label>Model AI<input name='model' maxlength='48' value='\");\n  html += htmlEscape(modelName);\n  html += F(\"'></label><button type='submit'>Luu &amp; Khoi dong lai</button></form></body></html>\");\n  server.send(status, \"text/html; charset=utf-8\", html);\n}\n\nvoid portalHandleRoot() {\n  sendPortalPage(200, \"\");\n}\n\nvoid portalHandleSave() {\n  String ssid = server.arg(\"ssid\");\n  String pass = server.arg(\"pass\");\n  String key = server.arg(\"apikey\");\n  String model = server.arg(\"model\");\n  ssid.trim();\n  key.trim();\n  model.trim();\n\n  String err;\n  if (ssid.length() == 0 || ssid.length() > 32) err = \"SSID phai tu 1 den 32 ky tu.\";\n  else if (pass.length() > 63 || (pass.length() > 0 && pass.length() < 8)) err = \"Mat khau Wi-Fi phai 8-63 ky tu (mang mo thi de trong).\";\n  else if (key.length() > 0 && !validApiKey(key)) err = \"API Key khong hop le.\";\n  else if (key.length() == 0 && geminiKey.length() == 0) err = \"Chua co API Key.\";\n  else if (model.length() > 0 && !validModel(model)) err = \"Ten model chi gom a-z, 0-9, dau - va dau cham.\";\n  if (err.length()) {\n    sendPortalPage(400, err);\n    return;\n  }\n\n  bool ssidChanged = (ssid != wifiSSID);\n  prefs.begin(PREF_NS, false);\n  prefs.putString(\"ssid\", ssid);\n  if (pass.length() > 0 || ssidChanged) prefs.putString(\"pass\", pass);\n  if (key.length() > 0) prefs.putString(\"apikey\", key);\n  prefs.putString(\"model\", model.length() ? model : String(DEFAULT_MODEL));\n  prefs.end();\n\n  server.send(200, \"text/html; charset=utf-8\",\n              F(\"<!DOCTYPE html><html><head><meta charset='utf-8'></head><body style='font-family:sans-serif'>\"\n                \"<h3>Da luu cau hinh. Dang khoi dong lai...</h3></body></html>\"));\n  logf(\"[PORTAL] Da luu cau hinh SSID=%s model=%s\\n\", ssid.c_str(), model.length() ? model.c_str() : DEFAULT_MODEL);\n  restartAtMs = millis() + 1500;\n}\n\nvoid portalHandleNotFound() {\n  server.sendHeader(\"Location\", \"/\", true);\n  server.send(302, \"text/plain\", \"\");\n}\n\nvoid startConfigPortal() {\n  if (portalActive) { goMode(MODE_PORTAL); return; }\n  showStatusBanner(\"MO CONG CAU HINH\", \"Dang quet Wi-Fi...\");\n  WiFi.mode(WIFI_AP_STA);\n  WiFi.softAP(AP_SSID, apPassword.c_str());\n  int n = WiFi.scanNetworks();\n  ssidOptions = \"\";\n  for (int i = 0; i < n && i < 20; i++) {\n    String s = WiFi.SSID(i);\n    if (s.length()) ssidOptions += \"<option value='\" + htmlEscape(s) + \"'>\";\n  }\n  WiFi.scanDelete();\n  server.begin();\n  portalActive = true;\n  logf(\"[PORTAL] Wi-Fi %s | mat khau %s | http://%s\\n\", AP_SSID, apPassword.c_str(),\n       WiFi.softAPIP().toString().c_str());\n  goMode(MODE_PORTAL);\n}\n\nvoid stopConfigPortal() {\n  if (!portalActive) return;\n  server.stop();\n  WiFi.softAPdisconnect(true);\n  WiFi.mode(WIFI_STA);\n  if (wifiSSID.length() && WiFi.status() != WL_CONNECTED) WiFi.begin(wifiSSID.c_str(), wifiPass.c_str());\n  portalActive = false;\n  logf(\"[PORTAL] Da dong cong cau hinh\\n\");\n}\n\nvoid clearSavedWifi() {\n  prefs.begin(PREF_NS, false);\n  prefs.remove(\"ssid\");\n  prefs.remove(\"pass\");\n  prefs.end();\n  wifiSSID = \"\";\n  wifiPass = \"\";\n  WiFi.disconnect(false, true);\n  showStatusBanner(\"DA XOA WI-FI CU\", \"SETTINGS > 1 de cai\");\n  delay(1500);\n  goMode(MODE_SETTINGS);\n}\n\n// =====================================================================\n// 12. XU LY PHIM\n// =====================================================================\nvoid panicExit() {\n  aiResponse = \"\";\n  wrapCount = 0;\n  aiScrollLine = 0;\n  shiftArmed = false;\n  calcClear();\n  if (portalActive) stopConfigPortal();\n  logf(\"[KEY] Thoat nhanh ve man hinh may tinh\\n\");\n  goMode(MODE_CALC);\n}\n\nvoid scrollPage(int dir) {\n  int maxStart = (totalPages() - 1) * AI_LINES_PER_PAGE;\n  if (maxStart < 0) maxStart = 0;\n  aiScrollLine += dir * AI_LINES_PER_PAGE;\n  if (aiScrollLine < 0) aiScrollLine = 0;\n  if (aiScrollLine > maxStart) aiScrollLine = maxStart;\n}\n\nvoid cyclePrompt() {\n  promptModeIdx = (promptModeIdx + 1) % 4;\n  logf(\"[AI] Che do cau lenh: %s\\n\", promptLabels[promptModeIdx]);\n}\n\nvoid onKey(int r, int c, KeyAct act, uint32_t holdMs) {\n  const char* name = keyMap[r][c];\n  logf(\"[KEY SCAN] Row=%d, Col=%d -> Key='%s'\", r, c, name);\n  if (act != KEY_PRESS) logf(\" (Hold=%lums)\", (unsigned long)holdMs);\n  logf(\"\\n\");\n\n  if (currentMode == MODE_KEYTEST) {\n    if (act == KEY_AC_LONG) { goMode(MODE_CALC); return; }\n    testKeyCount++;\n    drawKeyTestScreen(name[0] ? name : \"--\", r, c);\n    return;\n  }\n\n  if (currentMode == MODE_PORTAL) {\n    String k(name);\n    if (k == \"AC\" || k == \"BACK\") { stopConfigPortal(); goMode(MODE_CALC); }\n    return;\n  }\n\n  if (act == KEY_AC_LONG) { panicExit(); return; }\n  if (name[0] == '\\0') return;\n\n  String key(name);\n  if (key == \"SHIFT\") {\n    shiftArmed = !shiftArmed;\n    redraw();\n    return;\n  }\n  bool sh = shiftArmed;\n  shiftArmed = false;\n\n  // Phim/to hop dung chung moi man hinh\n  if (key == \"HOME\") { goMode(MODE_HOME); return; }\n  if (key == \"SET\")  { goMode(MODE_SETTINGS); return; }\n  if (sh && key == \"EXE\") { captureAndSolveAI(true); return; }\n  if (sh && key == \"1\")   { goMode(MODE_CALC); return; }\n  if (sh && key == \"3\")   { openHistory(0); return; }\n\n  switch (currentMode) {\n    case MODE_HOME:\n      if (key == \"1\") goMode(MODE_CALC);\n      else if (key == \"2\") goMode(MODE_AI_CAM);\n      else if (key == \"3\") openHistory(0);\n      else if (key == \"4\") goMode(MODE_SETTINGS);\n      else if (key == \"BACK\" || key == \"AC\") goMode(MODE_CALC);\n      else redraw();\n      return;\n\n    case MODE_SETTINGS:\n      if (key == \"1\") startConfigPortal();\n      else if (key == \"2\") testCameraFromSettings();\n      else if (key == \"3\") clearSavedWifi();\n      else if (key == \"4\") { testKeyCount = 0; goMode(MODE_KEYTEST); }\n      else if (key == \"BACK\" || key == \"AC\") goMode(MODE_CALC);\n      else redraw();\n      return;\n\n    case MODE_AI_CAM:\n      if (key == \"EXE\" || key == \"OK\") captureAndSolveAI(false);\n      else if (key == \"TOOLS\" || key == \"FORMAT\") { cyclePrompt(); drawAICamScreen(); }\n      else if (key == \"BACK\" || key == \"AC\") goMode(MODE_CALC);\n      else redraw();\n      return;\n\n    case MODE_AI_RESULT:\n      if (key == \"UP\" || key == \"LEFT\") { scrollPage(-1); drawAIResult(); }\n      else if (key == \"DOWN\" || key == \"RIGHT\") { scrollPage(1); drawAIResult(); }\n      else if (key == \"EXE\" || key == \"OK\") captureAndSolveAI(false);\n      else if (key == \"TOOLS\" || key == \"FORMAT\") { cyclePrompt(); goMode(MODE_AI_CAM); }\n      else if (key == \"BACK\" || key == \"AC\") goMode(MODE_AI_CAM);\n      else redraw();\n      return;\n\n    case MODE_HISTORY:\n      if (key == \"UP\") { scrollPage(-1); drawHistory(); }\n      else if (key == \"DOWN\") { scrollPage(1); drawHistory(); }\n      else if (key == \"RIGHT\" && historyIdx + 1 < historyCount) openHistory(historyIdx + 1);\n      else if (key == \"LEFT\" && historyIdx > 0) openHistory(historyIdx - 1);\n      else if (key == \"BACK\" || key == \"AC\") goMode(MODE_CALC);\n      else redraw();\n      return;\n\n    case MODE_CALC:\n    default:\n      break;\n  }\n\n  // MODE_CALC\n  if (key == \"TOOLS\") { testKeyCount = 0; goMode(MODE_KEYTEST); return; }\n  if (key == \"OK\")    { captureAndSolveAI(false); return; }\n  if (key == \"AC\")    { calcClear(); }\n  else if (key == \"DEL\") { calcDelete(); }\n  else if (key == \"EXE\") { calcEvaluate(); }\n  else {\n    const char* tok = calcTokenForKey(key);\n    if (tok) calcAppend(tok);\n  }\n  drawCalcScreen();\n}\n\n// Quet ma tran khong chan: chong doi 25 ms, phim AC phan biet bam ngan / giu\nvoid pollKeypad() {\n  static uint32_t lastPoll  = 0;\n  static int      candKey   = -1;\n  static uint32_t candSince = 0;\n  static int      stableKey = -1;\n  static uint32_t pressT0   = 0;\n  static bool     longFired = false;\n  static uint8_t  errCount  = 0;\n\n  if (!mcpOK) return;\n  uint32_t now = millis();\n  if (now - lastPoll < KEY_POLL_MS) return;\n  lastPoll = now;\n\n  int k = scanMatrixOnce();\n  if (k == -2) {\n    if (++errCount >= MCP_MAX_ERRORS) {\n      mcpOK = false;\n      logf(\"[WARN] MCP23017 mat ket noi I2C - kiem tra SDA/SCL, tro 12k chan RESET\\n\");\n    }\n    return;\n  }\n  errCount = 0;\n\n  if (k != candKey) { candKey = k; candSince = now; }\n  if (now - candSince >= KEY_DEBOUNCE_MS && candKey != stableKey) {\n    if (stableKey >= 0) {\n      int r = stableKey / KEY_COLS, c = stableKey % KEY_COLS;\n      if (strcmp(keyMap[r][c], \"AC\") == 0 && !longFired) onKey(r, c, KEY_AC_SHORT, now - pressT0);\n    }\n    stableKey = candKey;\n    longFired = false;\n    if (stableKey >= 0) {\n      pressT0 = now;\n      int r = stableKey / KEY_COLS, c = stableKey % KEY_COLS;\n      if (strcmp(keyMap[r][c], \"AC\") != 0) onKey(r, c, KEY_PRESS, 0);\n    }\n  }\n\n  if (stableKey >= 0 && !longFired) {\n    int r = stableKey / KEY_COLS, c = stableKey % KEY_COLS;\n    if (strcmp(keyMap[r][c], \"AC\") == 0) {\n      uint32_t th = (currentMode == MODE_KEYTEST) ? AC_HOLD_KEYTEST_MS : AC_HOLD_PANIC_MS;\n      uint32_t held = millis() - pressT0;\n      if (held >= th) {\n        longFired = true;\n        onKey(r, c, KEY_AC_LONG, held);\n      }\n    }\n  }\n}\n\n// Nut BOOT: bam = chup SVGA, giu 3 giay = mo cong cau hinh (dung khi chua han ma tran phim)\nvoid pollBootButton() {\n  static bool     lastRaw   = HIGH;\n  static bool     stable    = HIGH;\n  static uint32_t changedAt = 0;\n  static uint32_t pressedAt = 0;\n  static bool     longDone  = false;\n\n  bool raw = digitalRead(BOOT_BTN_PIN);\n  uint32_t now = millis();\n  if (raw != lastRaw) { lastRaw = raw; changedAt = now; }\n  if (now - changedAt >= 30 && raw != stable) {\n    stable = raw;\n    if (stable == LOW) {\n      pressedAt = now;\n      longDone = false;\n    } else if (!longDone) {\n      logf(\"[BOOT] Bam ngan\\n\");\n      if (currentMode == MODE_PORTAL) { stopConfigPortal(); goMode(MODE_CALC); }\n      else if (currentMode != MODE_KEYTEST) captureAndSolveAI(false);\n    }\n  }\n  if (stable == LOW && !longDone && now - pressedAt >= BOOT_LONG_MS) {\n    longDone = true;\n    logf(\"[BOOT] Giu 3 giay -> mo cong cau hinh\\n\");\n    startConfigPortal();\n  }\n}\n\nvoid pollWifiStatus() {\n  static uint32_t lastCheck = 0;\n  uint32_t now = millis();\n  if (now - lastCheck < 500) return;\n  lastCheck = now;\n  bool up = (WiFi.status() == WL_CONNECTED);\n  if (up == lastWifiUp) return;\n  lastWifiUp = up;\n  if (up) logf(\"[WIFI] Da ket noi %s, IP %s\\n\", wifiSSID.c_str(), WiFi.localIP().toString().c_str());\n  else    logf(\"[WIFI] Mat ket noi\\n\");\n  if (currentMode != MODE_PORTAL && currentMode != MODE_AI_RESULT && currentMode != MODE_HISTORY) redraw();\n}\n\n// =====================================================================\n// 13. SETUP & LOOP\n// =====================================================================\nString makeApPassword() {\n  static const char charset[] = \"23456789ABCDEFGHJKMNPQRSTUVWXYZ\";\n  char pw[11];\n  for (int i = 0; i < 10; i++) pw[i] = charset[random((long)(sizeof(charset) - 1))];   // RNG phan cung (RF dang bat)\n  pw[10] = '\\0';\n  return String(pw);\n}\n\nvoid loadSettings() {\n  prefs.begin(PREF_NS, false);\n  wifiSSID   = prefs.getString(\"ssid\", \"\");\n  wifiPass   = prefs.getString(\"pass\", \"\");\n  geminiKey  = prefs.getString(\"apikey\", \"\");\n  modelName  = prefs.getString(\"model\", DEFAULT_MODEL);\n  apPassword = prefs.getString(\"appass\", \"\");\n  prefs.end();\n  if (!validModel(modelName)) modelName = DEFAULT_MODEL;\n}\n\n// Mat khau AP ngau nhien 10 ky tu, sinh 1 lan va luu NVS (goi sau khi bat Wi-Fi de RNG dung nhieu RF)\nvoid ensureApPassword() {\n  if (apPassword.length() >= 8) return;\n  apPassword = makeApPassword();\n  prefs.begin(PREF_NS, false);\n  prefs.putString(\"appass\", apPassword);\n  prefs.end();\n}\n\nvoid setup() {\n  Serial.begin(115200);\n#if defined(ARDUINO_USB_CDC_ON_BOOT) && ARDUINO_USB_CDC_ON_BOOT\n  Serial0.begin(115200);\n#endif\n  delay(300);\n  pinMode(BOOT_BTN_PIN, INPUT_PULLUP);\n\n  loadSettings();\n\n  WiFi.persistent(false);\n  WiFi.mode(WIFI_STA);\n  WiFi.setAutoReconnect(true);\n  ensureApPassword();\n  if (wifiSSID.length() > 0) WiFi.begin(wifiSSID.c_str(), wifiPass.c_str());\n\n  server.on(\"/\", HTTP_GET, portalHandleRoot);\n  server.on(\"/save\", HTTP_POST, portalHandleSave);\n  server.onNotFound(portalHandleNotFound);\n\n  runBootSelfTest();\n  logf(\"[CFG] Wi-Fi: %s | API Key: %s | Model: %s\\n\", wifiSSID.length() ? wifiSSID.c_str() : \"(chua cai)\",\n       geminiKey.length() ? \"da luu\" : \"(chua co)\", modelName.c_str());\n  logf(\"[CFG] Giu nut BOOT 3 giay hoac SETTINGS > 1 de mo cong cau hinh %s\\n\", AP_SSID);\n\n  drawKeyTestScreen(\"\", -1, -1);\n  uint32_t t0 = millis();\n  while (millis() - t0 < 2500) delay(20);\n\n  if (!psramOK || !camOK) {\n    currentMode = MODE_KEYTEST;            // Giu bang kiem thu de chan doan\n    drawKeyTestScreen(\"\", -1, -1);\n  } else {\n    goMode(MODE_CALC);\n  }\n}\n\nvoid loop() {\n  if (portalActive) server.handleClient();\n  pollKeypad();\n  pollBootButton();\n  pollWifiStatus();\n  if (restartAtMs != 0 && (int32_t)(millis() - restartAtMs) >= 0) ESP.restart();\n  delay(2);\n}\n"
+      },
+      "main": "sketch.ino"
+    }
+  }
+}
