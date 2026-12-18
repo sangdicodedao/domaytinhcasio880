@@ -1,6 +1,7 @@
 /*
  * =========================================================================
- *  CASIO fx-880BTG AI EDITION - FIRMWARE V4.2
+ *  CASIO fx-880BTG AI EDITION
+ 
  *  Phan cung : ESP32-S3-N16R8 CAM + OV2640 + OLED 2.42" SSD1309 (I2C 0x3C)
  *              + MCP23017 (0x20) + ma tran phim 8x6 cua bo mach Casio
  *  Moi truong: Arduino IDE 2.x + goi "esp32 by Espressif Systems" 3.x
